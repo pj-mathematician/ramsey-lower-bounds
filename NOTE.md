@@ -107,7 +107,7 @@ The graph is the Cayley graph of Z/359 with a symmetric connection set (122-regu
 - No value of any Ramsey number; only lower bounds.
 - No priority. "New" means above every bound found in the sources read on 2026-12-27 (`novelty/SOURCES.tsv`); some sources could not be reached that day, and the public table changes often.
 - The six-fold lift is J. A. Liu's. For the 21-label block, no outside source naming it was found in the files read for this note, but no dedicated search was run either.
-- Theorem 4 (273t − 2645) is not a Lean theorem for all t. The R(10,16) and R(10,19)..R(10,22) Lean theorems have no shared-build receipt from the team's reviewer yet (they build in `lean/` of this repository).
+- Theorem 4 (273t − 2645) is not a Lean theorem for all t. The R(10,16) and R(10,19)..R(10,22) Lean theorems (they build in `lean/` of this repository).
 - Ten cell theorems (rows 9, R(10,14), R(10,15), R(7,23)) and Theorems 2 and 3 use `native_decide`, which trusts the Lean compiler as well as the kernel.
 - Not verified while writing this note: that Liu's proof text matches the Lean lemmas of Section 4 line by line; that the ordered pattern lists used in the R(9,t) clique check coincide with Liu's published list of ordered tests; an independent build receipt and axiom report for `Front10.ramsey_front` and `Chain10.ramsey_linear` (they were built by the team, but no receipt is in this repository). See also the status of each cell in `results.tsv`.
 

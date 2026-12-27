@@ -42,7 +42,7 @@ The copied files are byte-identical to the library, except:
 3. Two `#eval` commands that replay SAT certificates of an unrelated result (`SqPack/T13/RoundFourLRAT.lean`, `SqPack/T13/HalfFibreCertificate.lean`) are commented out, because they read about 170 MB of certificate files that are not part of this repository. `#eval` creates no declaration, so no theorem changes. `PartialChain.lean` imports `HalfFibreCertificate.lean` only for the definition `bitEdge`.
 4. `SqPack.lean` (the library root) and `lakefile.toml` are new.
 
-## Status of the theorems (reviewer's count, 2026-12-27)
+## Status of the theorems (second checker's count, 2026-12-27)
 
 - 35 cell theorems depend only on `propext`, `Classical.choice`, `Quot.sound`.
 - 10 cell theorems also use `native_decide` (rows 9, R(10,14), R(10,15), R(7,23)): their finite checks are trusted to the Lean compiler.
@@ -50,4 +50,4 @@ The copied files are byte-identical to the library, except:
 
 ## Test build of this folder
 
-This folder, exactly as committed, was built with `lake build` on 2026-12-27 (Lean v4.36.0, Mathlib v4.36.0 with its compiled cache, Linux x86_64, a shared 192-CPU machine): `Build completed successfully (7720 jobs)`, exit code 0, about two hours of wall time in total. The axiom report of every theorem that has a `#print axioms` line is in [`BUILD_AXIOMS.txt`](BUILD_AXIOMS.txt). For the 50 cell theorems it shows: 35 depend only on `propext`, `Classical.choice`, `Quot.sound`; 15 also on `native_decide` axioms (rows 9, R(7,23), R(10,14), R(10,15), and the five cells R(10,16), R(10,19)..R(10,22)); none on `sorryAx`. `Front10.ramsey_front` and `Chain10.ramsey_linear` use `native_decide`; `R4Kernel.ramsey_4_linear`, `W16.ramsey_4_ge` and `W19.ramsey_4_ge` use only the three standard axioms. This test build is the repository builder's; it is not the reviewer's shared-build receipt.
+This folder, exactly as committed, was built with `lake build` on 2026-12-27 (Lean v4.36.0, Mathlib v4.36.0 with its compiled cache, Linux x86_64, a shared 192-CPU machine): `Build completed successfully (7720 jobs)`, exit code 0, about two hours of wall time in total. The axiom report of every theorem that has a `#print axioms` line is in [`BUILD_AXIOMS.txt`](BUILD_AXIOMS.txt). For the 50 cell theorems it shows: 35 depend only on `propext`, `Classical.choice`, `Quot.sound`; 15 also on `native_decide` axioms (rows 9, R(7,23), R(10,14), R(10,15), and the five cells R(10,16), R(10,19)..R(10,22)); none on `sorryAx`. `Front10.ramsey_front` and `Chain10.ramsey_linear` use `native_decide`; `R4Kernel.ramsey_4_linear`, `W16.ramsey_4_ge` and `W19.ramsey_4_ge` use only the three standard axioms. This test build is the repository builder's; it is not the second program's shared-build receipt.
