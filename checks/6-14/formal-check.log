@@ -1,0 +1,6 @@
+Exact thresholds: red 6, blue 14; witness order 359; requested bound 360
+Graph SHA256: e2174f9b13b67c242ebf37a8c26a3979b12d9be6fba6d8d132354d2aaa763cc6
+Verified against formal data: all pairs, Lean vertex x maps to 6x mod 359
+Build receipt: out/review/r14/lean-review-1.log; SHA256: 65d608d602f3723ae5fe288a2625854ff257a8bc736a98214f23c665da6cbc8d
+Exact declaration from successful receipt: SqPack.T13.Opus.K614.ramsey_6_14_ge_360
+Dependency report: axioms.log

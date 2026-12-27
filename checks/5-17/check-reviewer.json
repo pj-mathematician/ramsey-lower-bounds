@@ -1,0 +1,64 @@
+{
+  "archive": "out/review/r5/five-65/result.json",
+  "archive_sha256": "ba18a44ffddd55aac096ac3822dd9ac216c139305cb896f1ce6d546a61fc86d9",
+  "record": {
+    "source": "../proofs/jobs/t13o_p5a/out/pool/a13_n65_p57r1.g6",
+    "base": "out/review/r5/five-65/base.g6",
+    "base_sha256": "44e87e2353491d4d8077aeb971b6f4038b108eb4b1d8f8572f709b30d4b58533",
+    "graph": "out/review/r5/five-65/witness.g6",
+    "sha256": "3f324cdfd9bc76cd81ec4f0484336e27e308f73ddaed527b093c38d9ed93d6c2",
+    "red": 5,
+    "blue": 17,
+    "order": 390,
+    "edges": 24975,
+    "red_witness": [
+      18,
+      21,
+      0,
+      3
+    ],
+    "blue_witness": [
+      39,
+      40,
+      41,
+      54,
+      60,
+      114,
+      144,
+      180,
+      186,
+      240,
+      252,
+      276,
+      288,
+      318,
+      354,
+      356
+    ],
+    "base_alpha": 13
+  },
+  "positive_clique": [
+    18,
+    21,
+    0,
+    3
+  ],
+  "positive_independent": [
+    39,
+    40,
+    41,
+    54,
+    60,
+    114,
+    144,
+    180,
+    186,
+    240,
+    252,
+    276,
+    288,
+    318,
+    354,
+    356
+  ]
+}

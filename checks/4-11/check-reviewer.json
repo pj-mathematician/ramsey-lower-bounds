@@ -1,0 +1,50 @@
+{
+  "archive": "out/review/r4/blocks/z21_m5_n105.json",
+  "archive_sha256": "26c79a00f41597ae4d9016256c8fcb16e80017c352e692eabe911e58a7cc36f2",
+  "record": {
+    "input": "work/opus/r9/g/z21_m5_n105.g6",
+    "sha256": "a07eb3aee7dafea8ba3db3adbaac94491af96ed56f2fcb00554c3a2e88284e7b",
+    "order": 105,
+    "edges": 1680,
+    "red": 4,
+    "blue": 11,
+    "red_witness": [
+      0,
+      1,
+      2
+    ],
+    "blue_witness": [
+      34,
+      40,
+      37,
+      42,
+      78,
+      81,
+      99,
+      60,
+      31,
+      0
+    ],
+    "base_alpha": 5,
+    "anchors": [
+      0
+    ]
+  },
+  "positive_clique": [
+    0,
+    1,
+    2
+  ],
+  "positive_independent": [
+    34,
+    40,
+    37,
+    42,
+    78,
+    81,
+    99,
+    60,
+    31,
+    0
+  ]
+}

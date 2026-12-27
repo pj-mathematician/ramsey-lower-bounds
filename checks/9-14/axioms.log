@@ -1,0 +1,11 @@
+Source: out/review/r14/lean-review-1.log
+Receipt SHA256: 65d608d602f3723ae5fe288a2625854ff257a8bc736a98214f23c665da6cbc8d
+'SqPack.T13.Opus.R914.ramsey_9_14_ge_973' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ R914.blue_ok._native.native_decide.ax_1_1,
+ R914.five_ok._native.native_decide.ax_1_1,
+ R914.near_ok._native.native_decide.ax_1_1,
+ R914.red_ok._native.native_decide.ax_1_1,
+ R914.tri_ok._native.native_decide.ax_1_1]
+BUILD rc=0

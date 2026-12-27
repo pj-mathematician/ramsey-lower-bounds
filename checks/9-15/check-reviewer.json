@@ -1,0 +1,71 @@
+{
+  "archive": "out/review/r3/witnesses.jsonl",
+  "archive_sha256": "7adfe3d00d4483692c65e3fd5d1a48da932248bcecb5b682a9b51ef79559d8f0",
+  "record": {
+    "path": "work/opus/r6/b/O_9_15_n1224_13.g6",
+    "sha256": "86fec7c44df80c926751f79ad5a2d4699830d3f2e4adec09f469a8fda10240e8",
+    "base": 34,
+    "base_edges": 132,
+    "base_red": 3,
+    "base_blue": 9,
+    "edges": 355032,
+    "pairs_checked": 748476,
+    "order": 1224,
+    "red": 9,
+    "blue": 15,
+    "forbidden_red": 0,
+    "forbidden_blue": 0,
+    "red_control": [
+      72,
+      75,
+      90,
+      93,
+      36,
+      39,
+      54,
+      57
+    ],
+    "blue_control": [
+      21,
+      22,
+      23,
+      24,
+      30,
+      108,
+      288,
+      324,
+      504,
+      612,
+      828,
+      936,
+      948,
+      950
+    ]
+  },
+  "positive_clique": [
+    72,
+    75,
+    90,
+    93,
+    36,
+    39,
+    54,
+    57
+  ],
+  "positive_independent": [
+    21,
+    22,
+    23,
+    24,
+    30,
+    108,
+    288,
+    324,
+    504,
+    612,
+    828,
+    936,
+    948,
+    950
+  ]
+}

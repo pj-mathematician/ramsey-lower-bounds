@@ -1,0 +1,75 @@
+{
+  "archive": "out/review/r4/blocks/L_7_12_n462.json",
+  "archive_sha256": "84b09bc3d025ca8d9d4c1bcb9e7d5aa8bc8fd54c7cc5d42cc5a027a3b2388302",
+  "record": {
+    "input": "work/opus/r9/g/L_7_12_n462.g6",
+    "sha256": "fc8eb267007a7fd01494195adac9991cff930ddc37797f358de78212f8b61757",
+    "order": 462,
+    "edges": 47523,
+    "red": 7,
+    "blue": 12,
+    "red_witness": [
+      42,
+      43,
+      44,
+      0,
+      1,
+      2
+    ],
+    "blue_witness": [
+      21,
+      202,
+      208,
+      205,
+      231,
+      267,
+      270,
+      393,
+      249,
+      199,
+      168
+    ],
+    "base_alpha": 6,
+    "anchors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "positive_clique": [
+    42,
+    43,
+    44,
+    0,
+    1,
+    2
+  ],
+  "positive_independent": [
+    21,
+    202,
+    208,
+    205,
+    231,
+    267,
+    270,
+    393,
+    249,
+    199,
+    168
+  ]
+}

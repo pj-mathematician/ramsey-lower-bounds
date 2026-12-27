@@ -1,0 +1,51 @@
+s	t	our_graph_order	our_bound	reviewer_located_floor	live_floor_today	registry_top_n	liu_top_n	leaps_lower	day_folder	flags_today	public_best_today	margin	floor_source_reviewer_wording	verdict
+4	11	105	106	103	103	102	102	103	ref/day_1227_0323	none	103	3	registry 4-11-102-1: jamesal1 (GitHub user); Liu catalogue K4_K11_n102 (catalogue ID, not an authorship assertion); Leaps in Bounds certificate tree	NEW against the sources reached today
+4	13	147	148	139	139	138	0	139	ref/day_1227_0323	none	139	9	registry 4-13-138-1: A. Nagda, P. Raghavan, A. Thakurta; Leaps in Bounds certificate tree	NEW against the sources reached today
+4	14	168	169	152	152	150	151	151	ref/day_1227_0323	none	152	17	Liu catalogue K4_K14_n151 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+4	15	189	190	165	165	163	164	164	ref/day_1227_0323	none	165	25	Liu catalogue K4_K15_n164 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+4	16	213	214	178	178	177	0	0	ref/day_1227_0323	none	178	36	registry 4-16-177-1: E. Kuznetsov	NEW against the sources reached today
+4	17	234	235	201	201	200	0	0	ref/day_1227_0323	none	201	34	registry 4-17-200-1: Isaac Liu	NEW against the sources reached today
+4	18	255	256	215	215	211	214	0	ref/day_1227_0323	none	215	41	Liu catalogue K4_K18_n214 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+4	19	279	280	253	253	252	252	0	ref/day_1227_0323	none	253	27	registry 4-19-252-1: jamesal1 (GitHub user); Liu catalogue K4_K19_n252 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+4	20	300	301	259	259	258	258	0	ref/day_1227_0323	none	259	42	registry 4-20-258-1: jamesal1 (GitHub user); Liu catalogue K4_K20_n258 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+4	21	321	322	268	267	266	264	0	ref/day_1227_0323	none	268	54	Kanthan, Leslie, Basios, Mike, Lavender, Greg (2026-12-19); ref/r4_zenodo/q5_p1.json; r4-21.g6; md5:d410dc552689acb9b52324af6999ceab	NEW against the sources reached today
+4	22	342	343	314	0	0	0	0	ref/day_1227_0323	none	314	29	Li et al. (unpublished earlier construction); M. Lindsay and J. W. Cain (2015); ref/ds1/DS1_fetched_2026-12-25.txt; out/review/r9/public-models/residue-4-22.json	NEW against the sources reached today
+5	17	390	391	388	0	0	0	0	ref/day_1227_0323	none	388	3	X. Xu, Z. Shao and S. P. Radziszowski (2011) [XSR2]; ref/ds1/DS1_fetched_2026-12-25.txt	NEW against the sources reached today
+5	18	438	439	433	433	432	420	0	ref/day_1227_0323	none	433	6	registry 5-18-432-1: Will Mitchell	NEW against the sources reached today
+5	20	522	523	517	517	516	504	0	ref/day_1227_0323	none	517	6	registry 5-20-516-1: Will Mitchell	NEW against the sources reached today
+5	21	588	589	565	565	500	564	0	ref/day_1227_0323	none	565	24	Liu catalogue K5_K21_n564 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+6	14	359	360	357	357	356	0	357	ref/day_1227_0323	none	357	3	registry 6-14-356-1: E. Kuznetsov; Leaps in Bounds certificate tree	NEW against the sources reached today
+7	12	462	463	420	420	419	0	420	ref/day_1227_0323	none	420	43	registry 7-12-419-1: Byungkun Jang; Leaps in Bounds certificate tree	NEW against the sources reached today
+7	13	567	568	516	516	515	514	516	ref/day_1227_0323	none	516	52	registry 7-13-515-1: TurinTech AI (Artemis), with SimpleRose; Leaps in Bounds certificate tree	NEW against the sources reached today
+7	14	672	673	557	557	552	556	553	ref/day_1227_0323	none	557	116	Liu catalogue K7_K14_n556 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+7	15	798	799	631	631	630	600	631	ref/day_1227_0323	none	631	168	registry 7-15-630-1: Will Mitchell; Leaps in Bounds certificate tree	NEW against the sources reached today
+7	16	924	925	708	708	707	0	0	ref/day_1227_0323	none	708	217	registry 7-16-707-1: C. J. Beisel	NEW against the sources reached today
+7	17	1050	1051	746	746	745	0	0	ref/day_1227_0323	none	746	305	registry 7-17-745-1: Will Mitchell	NEW against the sources reached today
+7	18	1155	1156	827	827	826	0	0	ref/day_1227_0323	none	827	329	registry 7-18-826-1: Byungkun Jang	NEW against the sources reached today
+7	19	1260	1261	949	949	948	0	0	ref/day_1227_0323	none	949	312	registry 7-19-948-1: Will Mitchell	NEW against the sources reached today
+7	20	1365	1366	1033	1033	1032	1032	0	ref/day_1227_0323	none	1033	333	registry 7-20-1032-1: Will Mitchell; Liu catalogue K7_K20_n1032 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+7	21	1470	1471	1214	0	0	0	0	ref/day_1227_0323	none	1214	257	W. Su, H. Luo, G. Li and Q. Li (2002) [SLLL]; ref/ds1/DS1_fetched_2026-12-25.txt:7126	NEW against the sources reached today
+7	22	1554	1555	1501	1501	0	1500	0	ref/day_1227_0323	none	1501	54	Liu catalogue K7_K22_n1500 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+8	16	966	967	923	923	913	922	0	ref/day_1227_0323	none	923	44	Liu catalogue K8_K16_n922 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+8	17	1092	1093	1005	0	0	0	0	ref/day_1227_0323	none	1005	88	DS1 §2.3(i), Xu, Xie, Exoo and Radziszowski (2004); date of input may differ; ref/ds1/DS1_fetched_2026-12-25.txt:636; ref/TABLE_R9.tsv	NEW against the sources reached today
+8	18	1260	1261	1134	1134	1133	0	0	ref/day_1227_0323	none	1134	127	registry 8-18-1133-1: Byungkun Jang	NEW against the sources reached today
+8	20	1533	1534	1459	0	0	0	0	ref/day_1227_0323	none	1459	75	Byungkun Jang (2026); ref/r4_github/repos/8rulerstar__ramsey-lower-bounds__seven-position-gluing__README.md:61; out/review/r9/public-models/models.json	NEW against the sources reached today
+8	21	1701	1702	1617	0	0	0	0	ref/day_1227_0323	none	1617	85	DS1 §2.3(i), Xu, Xie, Exoo and Radziszowski (2004); date of input may differ; ref/ds1/DS1_fetched_2026-12-25.txt:636; ref/TABLE_R9.tsv	NEW against the sources reached today
+8	22	1869	1870	1669	1635	1634	1634	0	ref/day_1227_0323	none	1669	201	Petebacher / ramsey-lift2 (release 2026-12-17); ref/petebacher/ramsey-lift2_README.md:17; out/review/r9/public-models/models.json	NEW against the sources reached today
+9	14	972	973	961	961	952	960	929	ref/day_1227_0323	none	961	12	Liu catalogue K9_K14_n960 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+9	15	1224	1225	1189	1189	1188	1152	1125	ref/day_1227_0323	none	1189	36	registry 9-15-1188-1: Will Mitchell	NEW against the sources reached today
+9	16	1404	1405	1369	1369	1145	1368	0	ref/day_1227_0323	none	1369	36	Liu catalogue K9_K16_n1368 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+9	18	1800	1801	1729	1729	0	1728	0	ref/day_1227_0323	none	1729	72	Liu catalogue K9_K18_n1728 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+9	19	2088	2089	1945	1945	0	1944	0	ref/day_1227_0323	none	1945	144	Liu catalogue K9_K19_n1944 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+9	20	2268	2269	2197	2197	1680	2196	0	ref/day_1227_0323	none	2197	72	Liu catalogue K9_K20_n2196 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+9	21	2520	2521	2449	2449	0	2448	0	ref/day_1227_0323	none	2449	72	Liu catalogue K9_K21_n2448 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+10	14	1218	1219	1029	1029	1028	1028	1005	ref/day_1227_0323	none	1029	190	registry 10-14-1028-1: jamesal1 (GitHub user); Liu catalogue K10_K14_n1028 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+10	15	1449	1450	1313	1313	1312	0	1313	ref/day_1227_0323	none	1313	137	registry 10-15-1312-1: himin397 (GitHub user), by a theorem of Xu, Xie, Exoo and Radziszowski; Leaps in Bounds certificate tree	NEW against the sources reached today
+10	16	1722	1723	1422	1422	1421	1336	0	ref/day_1227_0323	none	1422	301	registry 10-16-1421-1: Will Mitchell	NEW against the sources reached today
+10	19	2541	2542	2336	2336	0	2335	0	ref/day_1227_0323	none	2336	206	Liu catalogue K10_K19_n2335 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+10	20	2814	2815	2415	2415	0	2414	0	ref/day_1227_0323	none	2415	400	Liu catalogue K10_K20_n2414 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+10	21	3087	3088	2711	2711	2710	2497	0	ref/day_1227_0323	none	2711	377	registry 10-21-2710-1: Will Mitchell	NEW against the sources reached today
+10	22	3360	3361	2917	2917	2916	2562	0	ref/day_1227_0323	none	2917	444	registry 10-22-2916-1: Will Mitchell	NEW against the sources reached today
+4	23	363	364	320	320	319	319	0	ref/day_1227_0323	none	320	44	registry 4-23-319-1: P. J. Chrisbacher; Liu catalogue K4_K23_n319 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+4	24	384	385	371	371	369	370	0	ref/day_1227_0323	none	371	14	Liu catalogue K4_K24_n370 (catalogue ID, not an authorship assertion)	NEW against the sources reached today
+7	23	1638	1639	1513	1265	1264	0	0	ref/day_1227_0323	none	1513	126	DS1 §2.3(h), strengthened term [XSR2] (2011); date of input may differ; ref/ds1/DS1_fetched_2026-12-25.txt:631; ref/TABLE_R9.tsv	NEW against the sources reached today

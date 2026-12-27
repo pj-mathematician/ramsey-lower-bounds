@@ -1,0 +1,110 @@
+# verify/RESULTS.txt: output of verify/verify.py, one block per run. The rows are unedited; the "## Run" lines and these header lines label the runs.
+# Machine: Linux x86_64, 192 CPUs shared with other jobs (load average 120-280 during the runs), Python 3.13.
+# Runs B1 to C3 repeat cells that did not finish in run A, with longer limits; the last run of a cell is its result.
+# A row marked OPEN (NOT FINISHED) is no evidence either way.
+# Runs A and B1-B4 used an earlier revision of verify.py (sha256 68d91f857c28f75feecd5caa1faf06a331625d2066543701906fd0bf239bb46b).
+# It differs from the committed one only in scheduling: tasks were run in their natural order in batches of up to 64,
+# while the committed version runs the tasks with the largest candidate sets first, one per batch. The search itself is the same.
+
+## Run A: all 50 graphs, 48 worker processes, 60 s limit per search
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=48  time-limit=60 s  automorphisms=on  started 2026-12-27 06:54:54 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(4,11)	105	1680	1 aut, 5 orbits	none [0.1 s]	none [0.1 s]	PASS: R(4,11) >= 106	adj.txt equal	a07eb3aee7dafea8
+R(4,13)	147	3087	1 aut, 7 orbits	none [0.1 s]	none [0.3 s]	PASS: R(4,13) >= 148	adj.txt equal	d8fc666af1057bae
+R(4,14)	168	3948	1 aut, 8 orbits	none [0.1 s]	none [1.1 s]	PASS: R(4,14) >= 169	adj.txt equal	124b0b90f24fa322
+R(4,15)	189	4914	1 aut, 9 orbits	none [0.1 s]	none [3.8 s]	PASS: R(4,15) >= 190	adj.txt equal	de7559e2e0d0f0ba
+R(4,16)	213	5748	1 aut, 71 orbits	none [0.1 s]	NOT FINISHED (5595 of 5679 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	b89d38015e924b9e
+R(4,17)	234	6819	1 aut, 78 orbits	none [0.1 s]	NOT FINISHED (1448 of 6890 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	2fc0abcf110fd18d
+R(4,18)	255	7995	1 aut, 85 orbits	none [0.1 s]	NOT FINISHED (1050 of 8213 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	46029f500d8535a3
+R(4,19)	279	9405	1 aut, 93 orbits	none [0.1 s]	NOT FINISHED (1116 of 9883 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	639457cac5aaf347
+R(4,20)	300	10791	1 aut, 100 orbits	none [0.1 s]	NOT FINISHED (966 of 11451 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	5979c081655c1a36
+R(4,21)	321	12282	1 aut, 107 orbits	none [0.1 s]	NOT FINISHED (731 of 13131 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	159e9fc65bd6ccf4
+R(4,22)	342	13878	1 aut, 114 orbits	none [0.1 s]	NOT FINISHED (760 of 14923 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	38a8f98d30fdb519
+R(6,14)	359	21899	1 aut, 1 orbits	none [0.1 s]	none [9.9 s]	PASS: R(6,14) >= 360	adj.txt equal	e2174f9b13b67c24
+R(4,23)	363	15579	1 aut, 121 orbits	none [0.1 s]	NOT FINISHED (735 of 16827 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	6f05de4922e1bed4
+R(4,24)	384	17385	1 aut, 128 orbits	none [0.1 s]	NOT FINISHED (720 of 18843 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	e0aabe48fb42eb1f
+R(5,17)	390	24975	2 aut, 65 orbits	none [0.1 s]	NOT FINISHED (1067 of 8545 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	3f324cdfd9bc76cd
+R(5,18)	438	31215	2 aut, 73 orbits	none [0.1 s]	NOT FINISHED (1330 of 10821 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	27b62e2cfae8ae39
+R(7,12)	462	47523	1 aut, 22 orbits	none [0.2 s]	none [9.1 s]	PASS: R(7,12) >= 463	adj.txt equal	fc8eb267007a7fd0
+R(5,20)	522	42429	2 aut, 87 orbits	none [0.2 s]	NOT FINISHED (920 of 15679 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	e3dbf3c0ed8430d6
+R(7,13)	567	71169	1 aut, 27 orbits	none [0.3 s]	NOT FINISHED (4345 of 4360 tasks in 60 s) [60.3 s]	OPEN	adj.txt equal	1114c6222e18af75
+R(5,21)	588	53130	2 aut, 98 orbits	none [0.3 s]	NOT FINISHED (910 of 20006 tasks in 60 s) [60.3 s]	OPEN	adj.txt equal	f4d3395b10414bc3
+R(7,14)	672	98448	1 aut, 32 orbits	none [1.1 s]	NOT FINISHED (5960 of 6176 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	61f69fd7000dc730
+R(7,15)	798	134715	1 aut, 38 orbits	none [0.8 s]	NOT FINISHED (1023 of 8880 tasks in 60 s) [60.2 s]	OPEN	adj.txt equal	a428a3d929337918
+R(7,16)	924	172746	1 aut, 44 orbits	none [3.0 s]	NOT FINISHED (990 of 12256 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	82d171033924c2f9
+R(8,16)	966	189063	1 aut, 46 orbits	none [1.8 s]	NOT FINISHED (544 of 13376 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	fdb78d6fddad5fb7
+R(9,14)	972	231174	3 aut, 81 orbits	NOT FINISHED (11125 of 19629 tasks in 60 s) [60.1 s]	NOT FINISHED (2886 of 20142 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	3c6f20eea4e4d07a
+R(7,17)	1050	220941	1 aut, 50 orbits	none [2.1 s]	NOT FINISHED (1060 of 15904 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	00d720720ca23def
+R(8,17)	1092	240870	1 aut, 52 orbits	none [1.9 s]	NOT FINISHED (880 of 17104 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	4f4cce1a56ef77d9
+R(7,18)	1155	262983	1 aut, 55 orbits	none [2.3 s]	NOT FINISHED (1075 of 19432 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	dd76aa5e2b523f76
+R(10,14)	1218	367353	1 aut, 58 orbits	NOT FINISHED (1978 of 17841 tasks in 60 s) [60.0 s]	NOT FINISHED (2875 of 18032 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	09a081f117cd8788
+R(9,15)	1224	355032	3 aut, 102 orbits	NOT FINISHED (6864 of 30045 tasks in 60 s) [60.0 s]	NOT FINISHED (2142 of 32889 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	86fec7c44df80c92
+R(7,19)	1260	306642	1 aut, 60 orbits	none [4.2 s]	NOT FINISHED (1020 of 23408 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	20f1ee7d5e27704b
+R(8,18)	1260	310674	1 aut, 60 orbits	none [3.4 s]	NOT FINISHED (840 of 23216 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	4741ed4a8aa93655
+R(7,20)	1365	355278	1 aut, 65 orbits	none [4.8 s]	NOT FINISHED (1008 of 27672 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	66fc65dafa6532a0
+R(9,16)	1404	464382	3 aut, 117 orbits	NOT FINISHED (3978 of 39225 tasks in 60 s) [60.0 s]	NOT FINISHED (2632 of 43494 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	6b07481d6637b7ad
+R(10,15)	1449	509040	1 aut, 69 orbits	NOT FINISHED (1440 of 24654 tasks in 60 s) [60.0 s]	NOT FINISHED (2310 of 25992 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	fcc712a3bf5b01aa
+R(7,21)	1470	407211	1 aut, 70 orbits	none [6.5 s]	NOT FINISHED (1008 of 32304 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	4b888930f88b419c
+R(8,20)	1533	448434	1 aut, 73 orbits	none [8.4 s]	NOT FINISHED (900 of 34856 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	5d7733f9e59563d4
+R(7,22)	1554	450849	1 aut, 74 orbits	none [8.5 s]	NOT FINISHED (1081 of 36288 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	0ad082a1f1008e20
+R(7,23)	1638	494151	1 aut, 78 orbits	none [9.1 s]	NOT FINISHED (1092 of 40624 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	500334e52fd73f02
+R(8,21)	1701	540918	1 aut, 81 orbits	none [13.6 s]	NOT FINISHED (840 of 43416 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	1df71d9b0c353540
+R(10,16)	1722	694701	1 aut, 82 orbits	NOT FINISHED (1290 of 33573 tasks in 60 s) [60.1 s]	NOT FINISHED (1715 of 37808 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	8c8c7692e33ec777
+R(9,18)	1800	744300	3 aut, 150 orbits	NOT FINISHED (2176 of 62700 tasks in 60 s) [60.2 s]	NOT FINISHED (1088 of 73050 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	65e5cf127d50363f
+R(8,22)	1869	649194	1 aut, 89 orbits	none [13.9 s]	NOT FINISHED (896 of 52568 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	ffb1fc7b6b5fc112
+R(9,19)	2088	985500	3 aut, 174 orbits	NOT FINISHED (1216 of 82908 tasks in 60 s) [60.1 s]	NOT FINISHED (1024 of 99618 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	8b6304258e6d50dc
+R(9,20)	2268	1147770	3 aut, 189 orbits	NOT FINISHED (1280 of 96498 tasks in 60 s) [60.1 s]	NOT FINISHED (960 of 118773 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	723b657e27660fce
+R(9,21)	2520	1389420	3 aut, 210 orbits	NOT FINISHED (1024 of 116730 tasks in 60 s) [60.0 s]	NOT FINISHED (768 of 148920 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	d6f17a3b620787a4
+R(10,19)	2541	1453914	1 aut, 121 orbits	NOT FINISHED (832 of 69960 tasks in 60 s) [60.1 s]	NOT FINISHED (1344 of 84920 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	7e409c555091c6f5
+R(10,20)	2814	1769355	1 aut, 134 orbits	NOT FINISHED (960 of 85059 tasks in 60 s) [60.0 s]	NOT FINISHED (896 of 104752 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	e131a16a18b8155f
+R(10,21)	3087	2115645	1 aut, 147 orbits	NOT FINISHED (512 of 101627 tasks in 60 s) [60.0 s]	NOT FINISHED (1024 of 126664 tasks in 60 s) [60.1 s]	OPEN	adj.txt equal	fb8016576b39259f
+R(10,22)	3360	2492784	1 aut, 160 orbits	NOT FINISHED (512 of 119664 tasks in 60 s) [60.2 s]	NOT FINISHED (1024 of 150656 tasks in 60 s) [60.0 s]	OPEN	adj.txt equal	283594d2f7876585
+# 50 graphs: 6 PASS, 0 FAIL, 44 OPEN (search not finished)
+
+## Run B1: R(4,16), R(7,13), R(7,14), 32 workers, 7200 s limit per search
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=32  time-limit=7200 s  automorphisms=on  started 2026-12-27 07:59:21 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(4,16)	213	5748	1 aut, 71 orbits	none [0.3 s]	none [416.8 s]	PASS: R(4,16) >= 214	adj.txt equal	b89d38015e924b9e
+R(7,13)	567	71169	1 aut, 27 orbits	none [0.7 s]	none [112.1 s]	PASS: R(7,13) >= 568	adj.txt equal	1114c6222e18af75
+R(7,14)	672	98448	1 aut, 32 orbits	none [1.2 s]	none [566.2 s]	PASS: R(7,14) >= 673	adj.txt equal	61f69fd7000dc730
+# 3 graphs: 3 PASS, 0 FAIL, 0 OPEN (search not finished)
+
+## Run B2: R(4,17), R(4,18), 32 workers, 3600 s limit per search (the run was planned for three more cells and stopped by the builder after R(4,18); those cells were rerun in C1 and B4)
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=32  time-limit=3600 s  automorphisms=on  started 2026-12-27 07:59:21 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(4,17)	234	6819	1 aut, 78 orbits	none [0.1 s]	none [1468.4 s]	PASS: R(4,17) >= 235	adj.txt equal	2fc0abcf110fd18d
+R(4,18)	255	7995	1 aut, 85 orbits	none [0.2 s]	NOT FINISHED (8181 of 8213 tasks in 3600 s) [3600.0 s]	OPEN	adj.txt equal	46029f500d8535a3
+# (run still in progress or stopped when this file was written)
+
+## Run B3: R(7,16), 32 workers, 5400 s limit per search (planned to continue with R(8,16); stopped by the builder after R(7,16), so R(8,16) has only its run-A row)
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=32  time-limit=5400 s  automorphisms=on  started 2026-12-27 08:24:49 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(7,16)	924	172746	1 aut, 44 orbits	none [2.5 s]	NOT FINISHED (4393 of 12256 tasks in 5400 s) [5400.0 s]	OPEN	adj.txt equal	82d171033924c2f9
+# (run still in progress or stopped when this file was written)
+
+## Run B4: R(4,19), R(7,15) (in this order), 40 workers, 3600 s limit per search
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=40  time-limit=3600 s  automorphisms=on  started 2026-12-27 09:10:47 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(4,19)	279	9405	1 aut, 93 orbits	none [0.1 s]	NOT FINISHED (9643 of 9883 tasks in 3600 s) [3600.1 s]	OPEN	adj.txt equal	639457cac5aaf347
+R(7,15)	798	134715	1 aut, 38 orbits	none [0.6 s]	NOT FINISHED (8867 of 8880 tasks in 3600 s) [3600.0 s]	OPEN	adj.txt equal	a428a3d929337918
+# 2 graphs: 0 PASS, 0 FAIL, 2 OPEN (search not finished)
+
+## Run C1: R(4,18), R(5,17), R(5,18), 40 workers, 5400 s limit per search
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=40  time-limit=5400 s  automorphisms=on  started 2026-12-27 09:29:48 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(4,18)	255	7995	1 aut, 85 orbits	none [0.2 s]	none [1226.3 s]	PASS: R(4,18) >= 256	adj.txt equal	46029f500d8535a3
+R(5,17)	390	24975	2 aut, 65 orbits	none [0.2 s]	none [2271.0 s]	PASS: R(5,17) >= 391	adj.txt equal	3f324cdfd9bc76cd
+R(5,18)	438	31215	2 aut, 73 orbits	none [0.3 s]	NOT FINISHED (209 of 10821 tasks in 5400 s) [5400.0 s]	OPEN	adj.txt equal	27b62e2cfae8ae39
+# 3 graphs: 2 PASS, 0 FAIL, 1 OPEN (search not finished)
+
+## Run C2: R(4,19), 40 workers, 5400 s limit per search (planned to continue with R(4,20); stopped by the builder after R(4,19), so R(4,20) has only its run-A row)
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=40  time-limit=5400 s  automorphisms=on  started 2026-12-27 09:59:29 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(4,19)	279	9405	1 aut, 93 orbits	none [0.3 s]	NOT FINISHED (120 of 9883 tasks in 5400 s) [5400.0 s]	OPEN	adj.txt equal	639457cac5aaf347
+# (run still in progress or stopped when this file was written)
+
+## Run C3: R(7,15), 40 workers, 3600 s limit per search
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=40  time-limit=3600 s  automorphisms=on  started 2026-12-27 11:33:33 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(7,15)	798	134715	1 aut, 38 orbits	none [0.5 s]	none [1308.5 s]	PASS: R(7,15) >= 799	adj.txt equal	a428a3d929337918
+# 1 graphs: 1 PASS, 0 FAIL, 0 OPEN (search not finished)

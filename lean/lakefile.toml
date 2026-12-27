@@ -1,0 +1,20 @@
+name = "RamseyLowerBounds"
+version = "1.0.0"
+keywords = ["math", "ramsey"]
+defaultTargets = ["SqPack"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+# The modules under SqPack/T13 are copied unchanged from the team's SqPack
+# project, except that include_str paths now point into ./data.
+[[lean_lib]]
+name = "SqPack"

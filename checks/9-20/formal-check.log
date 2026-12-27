@@ -1,0 +1,6 @@
+Exact thresholds: red 9, blue 20; witness order 2268; requested bound 2269
+Graph SHA256: 723b657e27660fce7ad15e97b843370a846f0272e9a8022ecba2bf3b8627cbb7
+Verified against formal data: all pairs, two nested six-label lifts
+Build receipt: out/review/r14/lean-920-4.log; SHA256: a3fdf47ce441c35f8df714190be26f818fe8ce5d5054204bc68757a0864d941b
+Exact declaration from successful receipt: SqPack.T13.Opus.R920b.ramsey_9_20_ge_2269
+Dependency report: axioms.log

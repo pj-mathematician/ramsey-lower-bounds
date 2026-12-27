@@ -1,0 +1,15 @@
+check-lead.log -- proof team 13, the lead, round 15; tool work/r15/release15.py sha256 920f8ee864a033675623ee77ba5a09c9b27245db740b948f76693f607cbe9af3
+start 2026-12-27 03:32:54 UTC
+cell R(4,24): thresholds red 4 (clique), blue 24 (independent set); order N = 384; the bound a PASS would give: 385
+graph.g6 sha256 e0aabe48fb42eb1f9d9c048de638e8ea68202ddbc388c415f4f6edd6a90b16c0 = column graph_sha256 of the reviewer's out/review/r14/held/SUMMARY.tsv: yes
+strict graph6 read: one graph, n = 384, edges = 17385, degrees 42..97, padding bits zero
+adjacency.txt sha256 192941e88664954010cc39f07d4c601e9c13bc9d63edbdf875f5709297932c06: 384 x 384 over 0/1, equal to graph.g6 on all 147456 entries (hence symmetric, zero diagonal): yes
+positive control positive_clique (her record): 3 vertices [2, 1, 0]: pairwise adjacent: yes; size = the sharp value 3
+positive control positive_independent (her record): 23 vertices [336, 316, 323, 294, 273, 252, 231, 210, 189, 168, 147, 126, 105, 84, 63, 46, 53, 21, 0, 3, 6, 12, 357]: pairwise non-adjacent: yes; size = the sharp value 23
+exact check by the lead's program: work/bin/rcheck publish/ramsey-v1/4-24/graph.g6 4 24 (binary sha256 b5ea2c596d4783749f47841fea566048a902a6d88547e52af064576628bb3990; source work/chk/rcheck.c sha256 7395b911da1e86f51dcb8a46a81746e6a9e1148a0f31b7debbf0c38b668e991d; one thread; time limit 45 s)
+--- rcheck output (complete) ---
+rcheck file=publish/ramsey-v1/4-24/graph.g6 n=384 edges=17385 degrees=42..97 s=4 t=24 threads=1
+clique 4: NONE  nodes=14139
+--- end of rcheck output; exit code TIMEOUT; 45.1 s wall ---
+VERDICT of the lead's generic exact check: NOT COMPLETED (the search did not end within 45 s; this says nothing about the graph: see check-reviewer.json and the Lean theorem)
+end 2026-12-27 03:33:39 UTC

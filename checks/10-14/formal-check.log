@@ -1,0 +1,6 @@
+Exact thresholds: red 10, blue 14; witness order 1218; requested bound 1219
+Graph SHA256: 09a081f117cd8788ef03f1e609502f60619577b97cbbda00437c890eb2393f29
+Verified against formal data: all pairs, 21-block lift read from theorem input
+Build receipt: out/review/r6/jobs-final/t13o_lean13-build_all.out; SHA256: df7c96ce645dfa4cf5b24a4bb807adb2b70c07f4c0ae81a9e8825d2db7e15892
+Exact declaration from successful receipt: SqPack.T13.Opus.L1014c.ramsey_10_14_ge_1219
+Dependency report: axioms.log

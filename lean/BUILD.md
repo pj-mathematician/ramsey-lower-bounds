@@ -1,0 +1,53 @@
+# Rebuilding the Lean theorems
+
+This folder is a Lake project with the Lean 4 sources of the 50 cell theorems and of the general families described in `../NOTE.md`. The modules under `SqPack/T13/` are copied from the project's Lean library (`SqPack`), together with every module of that library they import (650 files). Nothing outside Mathlib and the Lean core is needed.
+
+## Pinned versions
+
+- Lean toolchain: `leanprover/lean4:v4.36.0` (`lean-toolchain`)
+- Mathlib: tag `v4.36.0`, commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (`lake-manifest.json`, which also pins plausible, LeanSearchClient, importGraph, proofwidgets, aesop, Qq, batteries and Cli)
+
+## Build
+
+```
+cd lean
+lake exe cache get      # download the compiled Mathlib (recommended)
+lake build              # builds SqPack.lean, which imports every theorem module
+```
+
+The build prints the axiom report of each cell theorem (`#print axioms` is in the source). Expect warnings from Mathlib's style linters, among them one for every use of `native_decide`; they are not errors. The build is long: the finite checks of the large cells take minutes each.
+
+To build one cell only, name its module, for example `lake build SqPack.T13.Opus.R4Kernel` (R(4,11), R(4,13), R(4,14), R(4,15)). The theorem of each cell and its module are listed in `../results.tsv` and in `../checks/<s>-<t>/statement.lean`.
+
+## Where things are
+
+| Module | Contents |
+|---|---|
+| `SqPack/T13/RamseyBounds.lean` | `classicalRamseyNumber`, `ForcesClique`, `lower_of_witness` |
+| `SqPack/T13/Opus/R4.lean`, `R4Kernel.lean` | the 21-label chain, R(4,t) ≥ 21t − 125 (`ramsey_4_linear`) and the cells R(4,11), R(4,13), R(4,14), R(4,15) |
+| `SqPack/T13/Opus/W16/Main.lean`, `W19/Main.lean`, `R4Fam.lean`, `R4Walk.lean` | R(4,t) ≥ 21t − 122 (t ≥ 16) and ≥ 21t − 119 (t ≥ 19), cells R(4,16)..R(4,22) |
+| `SqPack/T13/RoundFourteenLedger.lean` | cells R(4,23), R(4,24) |
+| `SqPack/T13/Opus/BlockLift.lean`, `BlockKernel.lean`, `ColourLift.lean`, `Pat7.lean`, `Pat8.lean` | the 21-label lift of an ordered base |
+| `SqPack/T13/Opus/Chain10.lean`, `Front10.lean` | R(10,t) ≥ 273t − 2687 and R(10,t) ≥ 273t − 2666 (`ramsey_front`) |
+| `SqPack/T13/PartialChain.lean`, `Opus/X1016` .. `Opus/X1022` | bases with exceptional points; cells R(10,16), R(10,19)..R(10,22) |
+| `SqPack/T13/Voltage.lean`, `VoltageClique.lean`, `Opus/SixKernel.lean`, `Opus/Double.lean` | the six-fold ordered lift and its double |
+| `SqPack/T13/Opus/K614.lean` | the circulant cell R(6,14) |
+
+## Changes against the project's library
+
+The copied files are byte-identical to the library, except:
+
+1. `include_str` paths point to `data/` in this folder instead of the team's working tree (5 graph6 base files used by the R(10,16) and R(10,19)..R(10,22) modules).
+2. The modules `Opus/X1016` .. `Opus/X1022` come from the release folders of those cells (`pending-source/`), placed at the module path they import themselves under.
+3. Two `#eval` commands that replay SAT certificates of an unrelated result (`SqPack/T13/RoundFourLRAT.lean`, `SqPack/T13/HalfFibreCertificate.lean`) are commented out, because they read about 170 MB of certificate files that are not part of this repository. `#eval` creates no declaration, so no theorem changes. `PartialChain.lean` imports `HalfFibreCertificate.lean` only for the definition `bitEdge`.
+4. `SqPack.lean` (the library root) and `lakefile.toml` are new.
+
+## Status of the theorems (reviewer's count, 2026-12-27)
+
+- 35 cell theorems depend only on `propext`, `Classical.choice`, `Quot.sound`.
+- 10 cell theorems also use `native_decide` (rows 9, R(10,14), R(10,15), R(7,23)): their finite checks are trusted to the Lean compiler.
+- 5 cell theorems (R(10,16), R(10,19)..R(10,22)) passed a private build only (`../checks/<cell>/pending-source/private-Bound.log`); they have no receipt from the team's shared build yet.
+
+## Test build of this folder
+
+This folder, exactly as committed, was built with `lake build` on 2026-12-27 (Lean v4.36.0, Mathlib v4.36.0 with its compiled cache, Linux x86_64, a shared 192-CPU machine): `Build completed successfully (7720 jobs)`, exit code 0, about two hours of wall time in total. The axiom report of every theorem that has a `#print axioms` line is in [`BUILD_AXIOMS.txt`](BUILD_AXIOMS.txt). For the 50 cell theorems it shows: 35 depend only on `propext`, `Classical.choice`, `Quot.sound`; 15 also on `native_decide` axioms (rows 9, R(7,23), R(10,14), R(10,15), and the five cells R(10,16), R(10,19)..R(10,22)); none on `sorryAx`. `Front10.ramsey_front` and `Chain10.ramsey_linear` use `native_decide`; `R4Kernel.ramsey_4_linear`, `W16.ramsey_4_ge` and `W19.ramsey_4_ge` use only the three standard axioms. This test build is the repository builder's; it is not the reviewer's shared-build receipt.

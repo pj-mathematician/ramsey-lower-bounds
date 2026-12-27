@@ -1,0 +1,33 @@
+R(10,21) >= 3088. Target graph SHA256 fb8016576b39259f1a7cced05add7989534dfcdb2e301e8f426c649976f1520c.
+Raw checker messages below are archived, not fresh searches unless explicitly indicated.
+Fresh all-pair equality to the ordered 21-lift of work/opus/r11/fr/g_a15.g6, SHA256 884b87a33796428cf4885e8e31f8b41ccaf46a6de7fdfc06d5c67b7ff9504bb0. Simultaneous cyclic label shift preserves every pair.
+--- out/review/r14/transfer-blue.log SHA256 f079ce2506191079f3462a6ba86d2545f140a5034bb0628b4fee4d8cb3a120b5 ---
+blue False exceptions mask 0 inductive step after 2 middle periods; exact maxima [7, 8, 9]
+blue False exceptions mask 1 inductive step after 2 middle periods; exact maxima [7, 8, 9]
+blue False exceptions mask 2 inductive step after 3 middle periods; exact maxima [7, 8, 9, 10]
+blue False exceptions mask 4 inductive step after 3 middle periods; exact maxima [7, 8, 9, 10]
+blue False exceptions mask 5 inductive step after 2 middle periods; exact maxima [7, 8, 9]
+all alpha >= 7 blue certified
+blue True exceptions mask 0 inductive step after 2 middle periods; exact maxima [7, 8, 9]
+blue True exceptions mask 1 inductive step after 3 middle periods; exact maxima [7, 8, 9, 10]
+blue True exceptions mask 2 inductive step after 3 middle periods; exact maxima [7, 8, 9, 10]
+blue True exceptions mask 4 inductive step after 3 middle periods; exact maxima [7, 8, 9, 10]
+blue True exceptions mask 5 inductive step after 3 middle periods; exact maxima [7, 8, 9, 10]
+all alpha >= 7 blue certified
+Base equals reconstructed exceptional word at a=15; alpha(lift) <= 15+5 by BlockLift.blue. The ordinary blocks use Chain10.start_free. Otherwise choose first occupied exception; translate one occupied label to zero. Later ordinary labels are not removed.
+Exception 1: graph 983be675ee47a14fc0fccbd62120bcd2f5a3bbbe73a482bef89c1a9348d8c3fd, 1334 points.
+--- out/review/r6/witnesses/10-21/red-receipts/r_m1.txt SHA256 9e6fe2cb39f8807e8170514e8e5edf4836dbf9031fd4550a39e8c91a2890fb58 ---
+clique 9: NONE  nodes=3092794791
+--- out/review/r6/witnesses/10-21/red-receipts/p_m1.txt SHA256 c88bcd6d00dc92d571a2d6f4b99139cd2ad1ca91477c73f3a1ba83a317da844b ---
+clique of size 9: NONE, 3202946176 nodes, 103.3 s
+Exception 12: graph 9988e0e8ffb2208e4c2720f56accf8638df834775c86b63f17323436acd87d87, 1169 points.
+--- out/review/r6/witnesses/10-21/red-receipts/r_m12.txt SHA256 c1d7ae302c1e056dfb50417b54e6d9970bd175b82f309182c9da19d54f14b026 ---
+clique 9: NONE  nodes=1194072541
+--- out/review/r6/witnesses/10-21/red-receipts/p_m12.txt SHA256 544ac4fbb65302bfbd38e3a2a3752c2c71352a42f25fb92ca3ee8ea3bd9d6b79 ---
+clique of size 9: NONE, 1258648901 nodes, 37.3 s
+Exception 146: graph 8f5d57a0733be8e07925db6c6e48759330fa58aabd32adc6423169c9c17f19ee, 1276 points.
+--- out/review/r6/witnesses/10-21/red-receipts/r_m146.txt SHA256 5779d3e0ed5ccb1f35943831fa2b35fd25ccc784916808f772bbb7baceb3517b ---
+clique 9: NONE  nodes=1900458118
+--- out/review/r6/witnesses/10-21/red-receipts/p_m146.txt SHA256 84836ffcd21324e6b9da4eb7ab32485e3622fb4f7a3b1f05149479064b6c3d0d ---
+clique of size 9: NONE, 1922367166 nodes, 49.8 s
+Positive attaining sets in reviewer-check.json. No priority determination.

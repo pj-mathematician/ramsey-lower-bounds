@@ -1,0 +1,37 @@
+import SqPack.T13.Opus.Pat7
+import SqPack.T13.Opus.SixParts
+
+/-! Tables for `R(7,16) ≥ 925`: the 21-vertex block over the ordered triangle-free base of `L716b` (44 points, at most 10 pairwise unjoined). -/
+
+set_option linter.style.longLine false
+
+namespace SqPack.T13.Opus.C716
+
+open PatKernel
+
+/-- Base points `u < v` are joined when bit `v - u` of row `u` is set (the list of `L716b`). -/
+def rows : List ℕ := [1237223276950, 292125018164, 1100587471002, 8598339890, 18287299074, 68754112544, 4571824770, 68736389132, 8594264102, 1141113356, 4299169814, 604112948, 16793658, 1074006082, 35659806, 67109936, 4464680, 9439292, 295198, 8396816, 8390680, 1049116, 69774, 69656, 262412, 262210, 18436, 580, 2210, 8206, 1192, 1108, 2602, 34, 898, 2, 230, 4, 6, 28, 14, 0, 0, 0]
+def S : ℕ → ℕ → Bool := BlockLift.rule rows
+
+/-- The length of a table row. -/
+def w : ℕ := 0x6c
+def W : ℕ := 0x1000000000000000000000000000
+/-- Row `x` is the word number `x`: bit `y + 64` says that the points `x`, `y` are joined; the 64 bits below have no meaning. -/
+def T : ℕ := 0x1950210208092c015a97019e9371942108040487dc930b302278a919580208120934f7096918175cfe404402080184eb4454a792922be6010804202cfa9fa732485172919200410050ee19905dcbe531df091c4020801bc3c41a3b43343a1e6808041008c17ef96181daa383015d0804202e9630f7593d108c3e0a00410050d254741f599dc6f7045d804000085582d37111ac529a2a210804048c7de8064963bab122a22102080b77d35dea8e4022512a20200120f16952ee72f3454f401d8410050ee521d7a0f4d387308a24020801a2f09dabb45c631701221804202c0d29eb57de1d51112013841008e9b82ebc9223330180084608120935e82f1db4c4f7b4010c702080dd7c01d4f54072690880c780404d4496ad67bd2634d04423860801edf5f1d90dca2f6b20043870050a9038a921825f10d80081868120db01602b100b9ed74010087a080d81a8d2b5a4485ad01204784202b466e9a083914f6512010785008c3cf17102b7f7f8704420285801fd29825c755212552000218585084bb3f97971d80ab0880807a404b54e0f1600cc4d19800810859508e1f7555983aa92f0100403a6028621a03fe0bbdb7b1201041a608c2d326e0055bdef7401008059a0e57eecdd3cb13d0908808041984f3b8488c368cb0a720042102609bee5789041c98ac380081080649c584133ac916ab3d0442020a086ac829abe1f4532e120042100416d3cb9f0c747ea2eb0442020a0299b39896a51a8749b01004020996f88bb8a8724c81ed4010080426986c45d188009454f08808041069ee789e6aa1b965f512010410196e220a8397b1dcdaf
+def G : ℕ := 0x100000000000ffffffffffffffff
+/-- All points. -/
+def A : ℕ := 0xfffffffffffffffffffffffffff
+/-- Unjoined points in the order of the search. -/
+def B : ℕ := 0x7ff0a7fefe7ffffffffffffffffbfffafe2ce7ffffffffffffffffdfdefeb2e5fffffffffffffffffeffff71e33dfffffffffffffffff7ef977ebcefffffffffffffffffbff7efdd50fffffffffffffffffdebffba67efffffffffffffffffefddd9977fffffffffffffffffff7f6fdf527ffffffffffffffffffbfb27cffcffffffffffffffffdfd7ffed7e0fffffffffffffffff5eefad5ff5ffffffffffffffff7fd77c7fd5fffffffffffffffff7dfbdf45dffffffffffffffffff7efdffe78bdffffffffffffffff5feefd6f5fefffffffffffffffffb777fa2effffffffffffffffff37bfbf9f73bfffffffffffffffff6fbdaffeb5ffffffffffffffff3f7fefbdbf8ffffffffffffffff67bff5fbcfbffffffffffffffffffafdbffb4bfffffffffffffffffef6f5f7bbdffffffffffffffffdba7deef3efffffffffffffffffe7b2ff7befbffffffffffffffffccff2fbfde7ffffffffffffffffee6bbfdfedeffffffffffffffffbfd87eeff5fffffffffffffffff9fe97df77feffffffffffffffff9cff777bfbdfffffffffffffffffa8beffdebfffffffffffffffff05bf7ffeffbffffffffffffffffec5ebef77dfffffffffffffffffe7fde8ffbf7ffffffffffffffffbb70f7bfdffffffffffffffffff9dfd575deffffffffffffffffffc877bbeff7fffffffffffffffffef7d9df9fbfffffffffffffffffd3f7fbcf7dfffffffffffffffff375ffabffefffffffffffffffff3b4fdfbfbf7fffffffffffffffffbdfa37effbffffffffffffffffeb8dcdfbffdfffffffffffffffff19eefd7ffeffffffffffffffff
+/-- The rest, in the order of the search. -/
+def B' : ℕ := 0x800f5801018ffffffffffffffff4000501d318ffffffffffffffff2021014d1a0ffffffffffffffff100008e1cc2ffffffffffffffff08106881431ffffffffffffffff040081022afffffffffffffffff02140045981ffffffffffffffff01022266880ffffffffffffffff00809020ad8ffffffffffffffff00404d83003ffffffffffffffff2028001281fffffffffffffffff0a11052a00affffffffffffffff802883802a0ffffffffffffffff820420ba200ffffffffffffffff81020018742ffffffffffffffffa0110290a01ffffffffffffffff0488805d100ffffffffffffffffc84040608c4ffffffffffffffff0904250014affffffffffffffffc0801042407ffffffffffffffff98400a04304ffffffffffffffff005024004b4ffffffffffffffff01090a08442ffffffffffffffff24582110c10ffffffffffffffff184d0084104ffffffffffffffff3300d040218ffffffffffffffff11944020121ffffffffffffffff402781100a0ffffffffffffffff60168208801ffffffffffffffff63008884042ffffffffffffffff05741002140fffffffffffffffffa408001004ffffffffffffffff13a14108820ffffffffffffffff18021700408ffffffffffffffff448f0840200ffffffffffffffff6202a8a2100ffffffffffffffff37884410080ffffffffffffffff10826206040ffffffffffffffff2c080430820ffffffffffffffffc8a00540010ffffffffffffffffc4b02040408ffffffffffffffff04205c81004ffffffffffffffff14723204002ffffffffffffffff0e611028001ffffffffffffffff
+/-- Byte `x`: the place of the point `x` in the search. -/
+def O : ℕ := 0xd0001182102032614221620190a2704052306110b1a28242507120c0e29081b2a0f101d1e131517091c1f2b
+/-- Byte `i`: the point at the place `i`. -/
+def O' : ℕ := 0xb0e151d2413141a222720010708020c161f2804210523061118090a0f2b10171e030d12191b1c2526292a
+
+theorem tab : joinTable 44 S 44 w W T = true := by decide +kernel
+theorem far : farTables 44 S 44 w W B B' A O O' = true := by decide +kernel
+theorem red : Pat7.clean (SixKernel.look w W T) G A 44 = true := by decide +kernel
+
+end SqPack.T13.Opus.C716

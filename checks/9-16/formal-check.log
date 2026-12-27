@@ -1,0 +1,6 @@
+Exact thresholds: red 9, blue 16; witness order 1404; requested bound 1405
+Graph SHA256: 6b07481d6637b7ad977f0793e30d839a0ced46704dd12121bbd7104a6d130e18
+Verified against formal data: all pairs, two nested six-label lifts
+Build receipt: out/review/r14/lean-review-1.log; SHA256: 65d608d602f3723ae5fe288a2625854ff257a8bc736a98214f23c665da6cbc8d
+Exact declaration from successful receipt: SqPack.T13.Opus.R916.ramsey_9_16_ge_1405
+Dependency report: axioms.log

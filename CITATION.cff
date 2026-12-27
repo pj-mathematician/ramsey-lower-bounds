@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these graphs or bounds, please cite them as below."
+title: "New lower bounds for classical Ramsey numbers"
+version: 1.0.0
+date-released: 2026-12-27
+license: Apache-2.0
+type: dataset
+authors:
+  - family-names: Vachharajani
+    given-names: Poojan
+    alias: pj-mathematician
+repository-code: "https://github.com/pj-mathematician/ramsey-lower-bounds"
+abstract: >-
+  Explicit graphs for 50 cells R(s,t) of the classical two-colour Ramsey table
+  (4 <= s <= 10, 11 <= t <= 24), each above every public lower bound located
+  for its cell on 2026-12-27, including R(4,11) >= 106, R(4,13) >= 148,
+  R(4,14) >= 169 and R(4,15) >= 190; with exhaustive check logs, a
+  stand-alone checker and Lean 4 theorems. Prepared with AI assistance from
+  Anthropic Claude Opus 5.6, Claude Fable 5.2 and OpenAI GPT-6.2 Astra.
+keywords:
+  - Ramsey numbers
+  - lower bounds
+  - graph theory
+  - Lean 4
+  - formal verification

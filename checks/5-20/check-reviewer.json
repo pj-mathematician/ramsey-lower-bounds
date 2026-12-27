@@ -1,0 +1,68 @@
+{
+  "archive": "out/review/r6/5-20.json",
+  "archive_sha256": "76b0beef228b2b2c580547b8739edb3fb248307941e40ab67ace196b7da27867",
+  "record": {
+    "red": 5,
+    "blue": 20,
+    "order": 522,
+    "graph": "work/opus/r12/g/L_5_20_n522.g6",
+    "sha256": "e3dbf3c0ed8430d6250bd82546b4027ef64f8f9255334ea8b1d43b1cb3412d57",
+    "base": "work/opus/r12/b/k16_n87.g6",
+    "base_sha256": "8caf8505783891a672c0e3acbdb571705150fd36d400e3b6b06b63f15f59fe1f",
+    "red_witness": [
+      6,
+      9,
+      0,
+      3
+    ],
+    "blue_witness": [
+      9,
+      10,
+      11,
+      54,
+      72,
+      144,
+      162,
+      174,
+      180,
+      186,
+      192,
+      204,
+      234,
+      264,
+      312,
+      384,
+      420,
+      462,
+      464
+    ],
+    "method": "ordered six-label; whole graph red and ordered-pattern check"
+  },
+  "positive_clique": [
+    6,
+    9,
+    0,
+    3
+  ],
+  "positive_independent": [
+    9,
+    10,
+    11,
+    54,
+    72,
+    144,
+    162,
+    174,
+    180,
+    186,
+    192,
+    204,
+    234,
+    264,
+    312,
+    384,
+    420,
+    462,
+    464
+  ]
+}

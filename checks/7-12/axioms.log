@@ -1,0 +1,4 @@
+Source: out/review/r14/lean-review-1.log
+Receipt SHA256: 65d608d602f3723ae5fe288a2625854ff257a8bc736a98214f23c665da6cbc8d
+'SqPack.T13.Opus.B712.ramsey_7_12_ge_463' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD rc=0

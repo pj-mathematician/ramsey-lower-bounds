@@ -1,0 +1,19 @@
+R(9,20) >= 2269. Target graph SHA256 723b657e27660fce7ad15e97b843370a846f0272e9a8022ecba2bf3b8627cbb7.
+Raw checker messages below are archived, not fresh searches unless explicitly indicated.
+All 2268 rows agree with the double ordered six-fold lift of 4af60d1dd10aaeaa000f9c74d91886029476e17fa59984ff0a1b0be2f72bbba0. Fresh base checks [{'color': 0, 'size': 3, 'mode': 'one', 'count': 0, 'witness': []}, {'color': 1, 'size': 14, 'mode': 'one', 'count': 0, 'witness': []}, {'color': 1, 'size': 13, 'mode': 'one', 'count': 1, 'witness': [24, 25, 23, 29, 26, 19, 43, 58, 49, 41, 10, 8, 4]}]; hence alpha <= 13+3+3=19. Direct full-lift red receipt:
+--- work/opus/r11/log/v_L_9_20_n2268.txt SHA256 729f98abbd0e7af01ea3557637bfaf8c29599cf75fb7e68f348f152a9b1c1b95 ---
+base work/opus/r11/b/c9_a13_n63_x.g6 sha256 4af60d1dd10aaeaa000f9c74d91886029476e17fa59984ff0a1b0be2f72bbba0
+clique 3: NONE  nodes=125
+independent set 14: NONE  nodes=9733
+RESULT PASS: no K_3, no independent 14-set on 63 vertices: R(3,14) >= 64
+clique of size 3: NONE, 61 nodes, 0.0 s
+independent set of size 14: NONE, 7418 nodes, 0.0 s
+RESULT VERIFIED
+BASE n=63 edges=387 degrees 10..13 triangles=0 ordered pentagons=0; independent 14-set: None (60289 nodes); independent 13-set: [2, 4, 5, 8, 9, 10, 16, 18, 23, 33, 38, 45, 47]
+LIFT n=2268 edges=1147770 degrees 955..1030 -> work/opus/r11/g/L_9_20_n2268.g6 sha256 723b657e27660fce7ad15e97b843370a846f0272e9a8022ecba2bf3b8627cbb7; claim R(9,20) >= 2269
+lift sha256 723b657e27660fce7ad15e97b843370a846f0272e9a8022ecba2bf3b8627cbb7
+t=46 done 185 of 1042962 (first fibres 185 of 378) nodes 7596886789
+clique of 9 points: NONE, all 1042962 tasks done, 9827223837 nodes, 58.4 s
+RESULT PART VERIFIED
+work/opus/r11/b/c9_a13_n63_x.g6 a=13: start n=63 pentagons=0 -> 63 points valid=1
+Positive attaining sets in reviewer-check.json. No priority determination.

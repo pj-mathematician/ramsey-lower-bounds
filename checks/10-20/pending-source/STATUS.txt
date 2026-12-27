@@ -1,0 +1,1 @@
+Unpromoted shared-package source, checked against private source. Private final rc0 at time of snapshot: True. No common-gate passing cell receipt claimed. Source includes require the full team's library and original base file.

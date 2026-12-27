@@ -1,0 +1,62 @@
+{
+  "archive": "out/review/r9/gap-9.json",
+  "archive_sha256": "d09f3b95583203dc5f2da1904cc597f969ad4bdfabab8a7240ade3b920e31879",
+  "record": {
+    "added": 0,
+    "alpha": 18,
+    "independent": [
+      231,
+      211,
+      218,
+      189,
+      168,
+      147,
+      126,
+      105,
+      84,
+      63,
+      46,
+      53,
+      21,
+      0,
+      3,
+      6,
+      12,
+      252
+    ],
+    "path": "out/review/r9/K12_r0.g6",
+    "sha256": "639457cac5aaf34787569f033a2645a06e07a13048789f5b2f80c351a1a7c3da",
+    "n": 279,
+    "edges": 9405,
+    "clique": [
+      2,
+      1,
+      0
+    ]
+  },
+  "positive_clique": [
+    2,
+    1,
+    0
+  ],
+  "positive_independent": [
+    231,
+    211,
+    218,
+    189,
+    168,
+    147,
+    126,
+    105,
+    84,
+    63,
+    46,
+    53,
+    21,
+    0,
+    3,
+    6,
+    12,
+    252
+  ]
+}

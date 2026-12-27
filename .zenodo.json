@@ -1,0 +1,23 @@
+{
+  "title": "New lower bounds for classical Ramsey numbers",
+  "version": "1.0.0",
+  "publication_date": "2026-12-27",
+  "upload_type": "dataset",
+  "description": "Explicit graphs for 50 cells R(s,t) of the classical two-colour Ramsey table (4 \u2264 s \u2264 10, 11 \u2264 t \u2264 24). Each graph on N vertices has no clique of size s and no independent set of size t, so R(s,t) \u2265 N+1; each bound was above every public lower bound located for its cell on 2026-12-27. Headline cells: R(4,11) \u2265 106, R(4,13) \u2265 148, R(4,14) \u2265 169, R(4,15) \u2265 190. Includes graph6 and adjacency files, logs of independent exhaustive checks, a stand-alone Python checker, Lean 4 theorems, and a technical note on the constructions (ordered 21-label block lifts, J. A. Liu's six-fold ordered lift, and R(10,t) \u2265 273t \u2212 2666 for all t \u2265 11). Review by the team's independent reviewer is in progress for every cell.",
+  "creators": [
+    {
+      "name": "Vachharajani, Poojan"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": ["Ramsey numbers", "lower bounds", "graph theory", "Lean 4", "formal verification"],
+  "notes": "Poojan Vachharajani, with AI assistance from Anthropic Claude Opus 5.6, Claude Fable 5.2 and OpenAI GPT-6.2 Astra.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/pj-mathematician/ramsey-lower-bounds",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

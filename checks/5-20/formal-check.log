@@ -1,0 +1,6 @@
+Exact thresholds: red 5, blue 20; witness order 522; requested bound 523
+Graph SHA256: e3dbf3c0ed8430d6250bd82546b4027ef64f8f9255334ea8b1d43b1cb3412d57
+Verified against formal data: all pairs, six-label lift of Lean base table
+Build receipt: out/review/r14/lean-review-1.log; SHA256: 65d608d602f3723ae5fe288a2625854ff257a8bc736a98214f23c665da6cbc8d
+Exact declaration from successful receipt: SqPack.T13.Opus.S520.ramsey_5_20_ge_523
+Dependency report: axioms.log

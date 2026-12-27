@@ -1,0 +1,172 @@
+R(10,16) >= 1723. Target graph SHA256 8c8c7692e33ec77756db06d381a37d64a4c89fc27b8ee4a3cf2c87b3ac46ffb6.
+Raw checker messages below are archived, not fresh searches unless explicitly indicated.
+Fresh all-pair equality to the ordered 21-lift of out/review/r5/exc-82/base.g6, SHA256 65f39020305fe0d056afaca7ec9d93027f61148418fb52fbbe934730956ae525. Simultaneous cyclic label shift preserves every pair.
+Fresh base independence search: [{'color': 1, 'size': 11, 'mode': 'one', 'count': 0, 'witness': []}, {'color': 1, 'size': 10, 'mode': 'one', 'count': 1, 'witness': [27, 30, 36, 42, 51, 68, 57, 14, 13, 0]}]; BlockLift.blue gives alpha <= 10+5.
+Red: choose least occupied block and shift one of its labels to zero; other nine must lie in the corresponding induced graph. Every one of 82 induced graphs re-encoded and matched to BOTH programs.
+--- work/opus/r11/log/anc_L_10_16_n1722_r.txt SHA256 f669040fd1c8588e7d183367da9bf5f268259c0da1a5f368b6a14a80bdfba2cb ---
+u000 clique 9: NONE  nodes=198995381
+u001 clique 9: NONE  nodes=234799500
+u002 clique 9: NONE  nodes=175978807
+u003 clique 9: NONE  nodes=207405675
+u004 clique 9: NONE  nodes=146216707
+u005 clique 9: NONE  nodes=125633859
+u006 clique 9: NONE  nodes=123035977
+u007 clique 9: NONE  nodes=146781643
+u008 clique 9: NONE  nodes=129608481
+u009 clique 9: NONE  nodes=165890125
+u010 clique 9: NONE  nodes=130928084
+u011 clique 9: NONE  nodes=145338796
+u012 clique 9: NONE  nodes=110742235
+u013 clique 9: NONE  nodes=103110028
+u014 clique 9: NONE  nodes=45272195
+u015 clique 9: NONE  nodes=92079745
+u016 clique 9: NONE  nodes=86682906
+u017 clique 9: NONE  nodes=99164461
+u018 clique 9: NONE  nodes=71162918
+u019 clique 9: NONE  nodes=57179191
+u020 clique 9: NONE  nodes=57841417
+u021 clique 9: NONE  nodes=56159459
+u022 clique 9: NONE  nodes=57077629
+u023 clique 9: NONE  nodes=78333200
+u024 clique 9: NONE  nodes=55711767
+u025 clique 9: NONE  nodes=44208192
+u026 clique 9: NONE  nodes=41967294
+u027 clique 9: NONE  nodes=39598673
+u028 clique 9: NONE  nodes=39140190
+u029 clique 9: NONE  nodes=35251081
+u030 clique 9: NONE  nodes=45099641
+u031 clique 9: NONE  nodes=25134883
+u032 clique 9: NONE  nodes=22708581
+u033 clique 9: NONE  nodes=22199080
+u034 clique 9: NONE  nodes=22714397
+u035 clique 9: NONE  nodes=22426756
+u036 clique 9: NONE  nodes=31349549
+u037 clique 9: NONE  nodes=28787243
+u038 clique 9: NONE  nodes=19446102
+u039 clique 9: NONE  nodes=20219514
+u040 clique 9: NONE  nodes=18731908
+u041 clique 9: NONE  nodes=16903000
+u042 clique 9: NONE  nodes=14083227
+u043 clique 9: NONE  nodes=16570870
+u044 clique 9: NONE  nodes=9976627
+u045 clique 9: NONE  nodes=8076027
+u046 clique 9: NONE  nodes=8089047
+u047 clique 9: NONE  nodes=5332782
+u048 clique 9: NONE  nodes=5235898
+u049 clique 9: NONE  nodes=10285046
+u050 clique 9: NONE  nodes=8754607
+u051 clique 9: NONE  nodes=4558878
+u052 clique 9: NONE  nodes=4741685
+u053 clique 9: NONE  nodes=4689884
+u054 clique 9: NONE  nodes=3860972
+u055 clique 9: NONE  nodes=3787944
+u056 clique 9: NONE  nodes=3116896
+u057 clique 9: NONE  nodes=1381839
+u058 clique 9: NONE  nodes=1568230
+u059 clique 9: NONE  nodes=1217938
+u060 clique 9: NONE  nodes=361603
+u061 clique 9: NONE  nodes=353680
+u062 clique 9: NONE  nodes=2524434
+u063 clique 9: NONE  nodes=454781
+u064 clique 9: NONE  nodes=259882
+u065 clique 9: NONE  nodes=264484
+u066 clique 9: NONE  nodes=332038
+u067 clique 9: NONE  nodes=236473
+u068 clique 9: NONE  nodes=273226
+u069 clique 9: NONE  nodes=836132
+u070 clique 9: NONE  nodes=775777
+u071 clique 9: NONE  nodes=179820
+u072 clique 9: NONE  nodes=382062
+u073 clique 9: NONE  nodes=105178
+u074 clique 9: NONE  nodes=39240
+u075 clique 9: NONE  nodes=20340
+u076 clique 9: NONE  nodes=456
+u077 clique 9: NONE  nodes=127
+u078 clique 9: NONE  nodes=117
+u079 clique 9: NONE  nodes=75
+u080 clique 9: NONE  nodes=65
+u081 clique 9: NONE  nodes=23
+--- work/opus/r11/log/anc_L_10_16_n1722_p.txt SHA256 c1ac4bd64e33f3c3356ee2a9508ca43402c8b67c336d82556feac9b8dd2740d1 ---
+u000 clique of size 9: NONE, 198811528 nodes, 20.2 s
+u001 clique of size 9: NONE, 232167742 nodes, 17.6 s
+u002 clique of size 9: NONE, 178057818 nodes, 14.1 s
+u003 clique of size 9: NONE, 206522186 nodes, 15.5 s
+u004 clique of size 9: NONE, 147528529 nodes, 11.3 s
+u005 clique of size 9: NONE, 124464126 nodes, 10.2 s
+u006 clique of size 9: NONE, 121125183 nodes, 9.9 s
+u007 clique of size 9: NONE, 142506695 nodes, 10.9 s
+u008 clique of size 9: NONE, 128868751 nodes, 9.5 s
+u009 clique of size 9: NONE, 159581158 nodes, 11.7 s
+u010 clique of size 9: NONE, 128072616 nodes, 8.0 s
+u011 clique of size 9: NONE, 144558168 nodes, 9.2 s
+u012 clique of size 9: NONE, 110629178 nodes, 8.7 s
+u013 clique of size 9: NONE, 101508898 nodes, 6.7 s
+u014 clique of size 9: NONE, 43884996 nodes, 3.8 s
+u015 clique of size 9: NONE, 91352873 nodes, 6.4 s
+u016 clique of size 9: NONE, 86832925 nodes, 6.3 s
+u017 clique of size 9: NONE, 97533306 nodes, 7.3 s
+u018 clique of size 9: NONE, 70033224 nodes, 5.1 s
+u019 clique of size 9: NONE, 56711896 nodes, 4.0 s
+u020 clique of size 9: NONE, 57267036 nodes, 4.2 s
+u021 clique of size 9: NONE, 54219653 nodes, 4.1 s
+u022 clique of size 9: NONE, 53440423 nodes, 3.3 s
+u023 clique of size 9: NONE, 73496677 nodes, 4.8 s
+u024 clique of size 9: NONE, 53672394 nodes, 3.6 s
+u025 clique of size 9: NONE, 43166441 nodes, 2.9 s
+u026 clique of size 9: NONE, 40805394 nodes, 2.7 s
+u027 clique of size 9: NONE, 38368545 nodes, 2.9 s
+u028 clique of size 9: NONE, 38687192 nodes, 2.6 s
+u029 clique of size 9: NONE, 34707138 nodes, 2.5 s
+u030 clique of size 9: NONE, 44110732 nodes, 3.4 s
+u031 clique of size 9: NONE, 25569990 nodes, 1.8 s
+u032 clique of size 9: NONE, 22765914 nodes, 1.7 s
+u033 clique of size 9: NONE, 22367760 nodes, 1.5 s
+u034 clique of size 9: NONE, 20565004 nodes, 1.4 s
+u035 clique of size 9: NONE, 20342712 nodes, 1.4 s
+u036 clique of size 9: NONE, 30183491 nodes, 1.9 s
+u037 clique of size 9: NONE, 27392436 nodes, 1.6 s
+u038 clique of size 9: NONE, 18243573 nodes, 1.2 s
+u039 clique of size 9: NONE, 19051141 nodes, 1.2 s
+u040 clique of size 9: NONE, 18312443 nodes, 1.2 s
+u041 clique of size 9: NONE, 16557279 nodes, 1.1 s
+u042 clique of size 9: NONE, 13477245 nodes, 0.9 s
+u043 clique of size 9: NONE, 15388513 nodes, 1.1 s
+u044 clique of size 9: NONE, 9909955 nodes, 0.7 s
+u045 clique of size 9: NONE, 7756849 nodes, 0.5 s
+u046 clique of size 9: NONE, 7754911 nodes, 0.5 s
+u047 clique of size 9: NONE, 4941168 nodes, 0.4 s
+u048 clique of size 9: NONE, 4939226 nodes, 0.3 s
+u049 clique of size 9: NONE, 9839642 nodes, 0.7 s
+u050 clique of size 9: NONE, 8932214 nodes, 0.6 s
+u051 clique of size 9: NONE, 4336178 nodes, 0.3 s
+u052 clique of size 9: NONE, 4530066 nodes, 0.4 s
+u053 clique of size 9: NONE, 4688545 nodes, 0.3 s
+u054 clique of size 9: NONE, 3939393 nodes, 0.3 s
+u055 clique of size 9: NONE, 3621465 nodes, 0.3 s
+u056 clique of size 9: NONE, 3034504 nodes, 0.2 s
+u057 clique of size 9: NONE, 1320543 nodes, 0.1 s
+u058 clique of size 9: NONE, 1387630 nodes, 0.1 s
+u059 clique of size 9: NONE, 1124610 nodes, 0.1 s
+u060 clique of size 9: NONE, 373600 nodes, 0.0 s
+u061 clique of size 9: NONE, 368825 nodes, 0.0 s
+u062 clique of size 9: NONE, 2546084 nodes, 0.2 s
+u063 clique of size 9: NONE, 489847 nodes, 0.0 s
+u064 clique of size 9: NONE, 272400 nodes, 0.0 s
+u065 clique of size 9: NONE, 289066 nodes, 0.0 s
+u066 clique of size 9: NONE, 354966 nodes, 0.0 s
+u067 clique of size 9: NONE, 254396 nodes, 0.0 s
+u068 clique of size 9: NONE, 300657 nodes, 0.0 s
+u069 clique of size 9: NONE, 947088 nodes, 0.1 s
+u070 clique of size 9: NONE, 835313 nodes, 0.1 s
+u071 clique of size 9: NONE, 206679 nodes, 0.0 s
+u072 clique of size 9: NONE, 429491 nodes, 0.0 s
+u073 clique of size 9: NONE, 119254 nodes, 0.0 s
+u074 clique of size 9: NONE, 42505 nodes, 0.0 s
+u075 clique of size 9: NONE, 23051 nodes, 0.0 s
+u076 clique of size 9: NONE, 352 nodes, 0.0 s
+u077 clique of size 9: NONE, 56 nodes, 0.0 s
+u078 clique of size 9: NONE, 51 nodes, 0.0 s
+u079 clique of size 9: NONE, 30 nodes, 0.0 s
+u080 clique of size 9: NONE, 25 nodes, 0.0 s
+u081 clique of size 9: NONE, 4 nodes, 0.0 s
+Positive attaining sets in reviewer-check.json. No priority determination.

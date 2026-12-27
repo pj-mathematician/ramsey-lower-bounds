@@ -1,0 +1,66 @@
+{
+  "archive": "out/review/r6/10-14.json",
+  "archive_sha256": "e49b958bf726daf650b16fed184a6a85f4cb7a3fd1aa72bde1245775961d1160",
+  "record": {
+    "red": 10,
+    "blue": 14,
+    "order": 1218,
+    "graph": "work/opus/r12/g/L_10_14_n1218.g6",
+    "sha256": "09a081f117cd8788ef03f1e609502f60619577b97cbbda00437c890eb2393f29",
+    "base": "work/opus/r12/s/a8_n58_i8b.g6",
+    "base_sha256": "5f5e50e99868261a750bc95368fb6dff41809825925862bdc62a87f39977a235",
+    "red_witness": [
+      42,
+      43,
+      44,
+      21,
+      22,
+      23,
+      0,
+      1,
+      2
+    ],
+    "blue_witness": [
+      42,
+      210,
+      441,
+      580,
+      586,
+      583,
+      630,
+      708,
+      711,
+      939,
+      648,
+      577,
+      504
+    ],
+    "method": "21-label; reconstructed anchored red neighbourhoods and structural blue bound"
+  },
+  "positive_clique": [
+    42,
+    43,
+    44,
+    21,
+    22,
+    23,
+    0,
+    1,
+    2
+  ],
+  "positive_independent": [
+    42,
+    210,
+    441,
+    580,
+    586,
+    583,
+    630,
+    708,
+    711,
+    939,
+    648,
+    577,
+    504
+  ]
+}

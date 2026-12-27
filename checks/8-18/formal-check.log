@@ -1,0 +1,6 @@
+Exact thresholds: red 8, blue 18; witness order 1260; requested bound 1261
+Graph SHA256: 4741ed4a8aa93655bb144403347868403dc48c374583af754009cfab606408aa
+Verified against formal data: all pairs, comparator replay in seals.log
+Build receipt: out/review/r14/lean-review-1.log; SHA256: 65d608d602f3723ae5fe288a2625854ff257a8bc736a98214f23c665da6cbc8d
+Exact declaration from successful receipt: SqPack.T13.Opus.C818.ramsey_8_18_ge_1261
+Dependency report: axioms.log

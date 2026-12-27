@@ -1,0 +1,6 @@
+Exact thresholds: red 4, blue 24; witness order 384; requested bound 385
+Graph SHA256: e0aabe48fb42eb1f9d9c048de638e8ea68202ddbc388c415f4f6edd6a90b16c0
+Verified against formal data: all pairs, comparator replay in seals.log
+Build receipt: out/review/r14/lean-review-1.log; SHA256: 65d608d602f3723ae5fe288a2625854ff257a8bc736a98214f23c665da6cbc8d
+Exact declaration from successful receipt: SqPack.T13.RoundFourteenLedger.ramsey_4_24_ge_385
+Dependency report: axioms.log

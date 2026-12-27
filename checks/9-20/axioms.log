@@ -1,0 +1,22 @@
+Source: out/review/r14/lean-920-4.log
+Receipt SHA256: a3fdf47ce441c35f8df714190be26f818fe8ce5d5054204bc68757a0864d941b
+'SqPack.T13.Opus.R920b.ramsey_9_20_ge_2269' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ blue_ok._native.native_decide.ax_1_1,
+ five_ok._native.native_decide.ax_1_1,
+ near_ok._native.native_decide.ax_1_1,
+ part0._native.native_decide.ax_1_1,
+ part1._native.native_decide.ax_1_1,
+ part10._native.native_decide.ax_1_1,
+ part11._native.native_decide.ax_1_1,
+ part2._native.native_decide.ax_1_1,
+ part3._native.native_decide.ax_1_1,
+ part4._native.native_decide.ax_1_1,
+ part5._native.native_decide.ax_1_1,
+ part6._native.native_decide.ax_1_1,
+ part7._native.native_decide.ax_1_1,
+ part8._native.native_decide.ax_1_1,
+ part9._native.native_decide.ax_1_1,
+ tri_ok._native.native_decide.ax_1_1]
+BUILD rc=0

@@ -1,0 +1,61 @@
+{
+  "archive": "out/review/r8/late/family.json",
+  "archive_sha256": "af6f27aa8486b8d62aa1b10c7020059f88cb05a2043ce06f1676e7d1c6d36682",
+  "record": {
+    "file": "out/review/r8/late/F_r1.g6",
+    "sha256": "2fc0abcf110fd18d2009b868173bd7197f4bcbc044f3a47a1bb3d8aa00d1f30b",
+    "n": 234,
+    "edges": 6819,
+    "omega": 3,
+    "alpha": 16,
+    "K4": 0,
+    "I_target": 0,
+    "lower": 235,
+    "clique": [
+      0,
+      1,
+      2
+    ],
+    "independent": [
+      189,
+      169,
+      176,
+      147,
+      126,
+      105,
+      84,
+      63,
+      46,
+      53,
+      21,
+      0,
+      3,
+      6,
+      12,
+      210
+    ]
+  },
+  "positive_clique": [
+    0,
+    1,
+    2
+  ],
+  "positive_independent": [
+    189,
+    169,
+    176,
+    147,
+    126,
+    105,
+    84,
+    63,
+    46,
+    53,
+    21,
+    0,
+    3,
+    6,
+    12,
+    210
+  ]
+}

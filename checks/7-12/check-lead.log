@@ -1,0 +1,17 @@
+check-lead.log -- proof team 13, the lead, round 15; tool work/r15/release15.py sha256 920f8ee864a033675623ee77ba5a09c9b27245db740b948f76693f607cbe9af3
+start 2026-12-27 03:33:39 UTC
+cell R(7,12): thresholds red 7 (clique), blue 12 (independent set); order N = 462; the bound a PASS would give: 463
+graph.g6 sha256 fc8eb267007a7fd01494195adac9991cff930ddc37797f358de78212f8b61757 = column graph_sha256 of the reviewer's out/review/r14/held/SUMMARY.tsv: yes
+strict graph6 read: one graph, n = 462, edges = 47523, degrees 197..213, padding bits zero
+adjacency.txt sha256 2b3b27ede04ca0a0de412b15375e1fd2afe1bcb77e0ae3534525d99319d40855: 462 x 462 over 0/1, equal to graph.g6 on all 213444 entries (hence symmetric, zero diagonal): yes
+positive control positive_clique (her record): 6 vertices [42, 43, 44, 0, 1, 2]: pairwise adjacent: yes; size = the sharp value 6
+positive control positive_independent (her record): 11 vertices [21, 202, 208, 205, 231, 267, 270, 393, 249, 199, 168]: pairwise non-adjacent: yes; size = the sharp value 11
+exact check by the lead's program: work/bin/rcheck publish/ramsey-v1/7-12/graph.g6 7 12 (binary sha256 b5ea2c596d4783749f47841fea566048a902a6d88547e52af064576628bb3990; source work/chk/rcheck.c sha256 7395b911da1e86f51dcb8a46a81746e6a9e1148a0f31b7debbf0c38b668e991d; one thread; time limit 45 s)
+--- rcheck output (complete) ---
+rcheck file=publish/ramsey-v1/7-12/graph.g6 n=462 edges=47523 degrees=197..213 s=7 t=12 threads=1
+clique 7: NONE  nodes=5479258
+independent set 12: NONE  nodes=74758570
+RESULT PASS: no K_7, no independent 12-set on 462 vertices: R(7,12) >= 463
+--- end of rcheck output; exit code 0; 28.3 s wall ---
+VERDICT of the lead's generic exact check: PASS (exit code 0, the one RESULT line is the PASS line for these thresholds and this order, graph.g6 unchanged after the run)
+end 2026-12-27 03:34:08 UTC
