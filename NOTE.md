@@ -1,6 +1,6 @@
 # Ordered block lifts and new lower bounds for classical Ramsey numbers
 
-Technical note for version 1.0.0 of this repository (2026-12-27). Written from the project's working notes. Statements are marked as follows:
+Technical note for version 1.0.1 of this repository (2026-12-27). Written from the project's working notes. Statements are marked as follows:
 
 - **[Lean]**: a Lean 4 theorem in `lean/`, with the axioms it uses;
 - **[proof + finite check]**: a mathematical argument whose finite cases were decided by exact computer search, not formalised as one Lean theorem;

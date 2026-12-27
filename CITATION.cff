@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these graphs or bounds, please cite them as below."
 title: "New lower bounds for classical Ramsey numbers"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-27
 license: Apache-2.0
 type: dataset

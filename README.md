@@ -2,7 +2,7 @@
 
 # New lower bounds for classical Ramsey numbers
 
-**Version 1.0.0, 2026-12-27.** Poojan Vachharajani, with AI assistance from Anthropic Claude Opus 5.6, Claude Fable 5.2 and OpenAI GPT-6.2 Astra.
+**Version 1.0.1, 2026-12-27.** Poojan Vachharajani, with AI assistance from Anthropic Claude Opus 5.6, Claude Fable 5.2 and OpenAI GPT-6.2 Astra.
 
 ## Abstract
 
@@ -236,7 +236,7 @@ Apache License 2.0, see [`LICENSE`](LICENSE). Copyright 2026 Poojan Vachharajani
 @software{vachharajani_ramsey_2026,
   author  = {Vachharajani, Poojan},
   title   = {New lower bounds for classical Ramsey numbers},
-  version = {1.0.0},
+  version = {1.0.1},
   date    = {2026-12-27},
   url     = {https://github.com/pj-mathematician/ramsey-lower-bounds},
   note    = {With AI assistance from Anthropic Claude Opus 5.6, Claude Fable 5.2 and OpenAI GPT-6.2 Astra}
