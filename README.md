@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/github/1514062111.svg)](https://doi.org/10.5281/zenodo.25694462)
+[![DOI](https://zenodo.org/badge/github/1514062111.svg)](https://doi.org/10.5281/zenodo.25695017)
 
 # New lower bounds for classical Ramsey numbers
 
