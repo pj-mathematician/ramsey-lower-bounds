@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1514062111.svg)](https://doi.org/10.5281/zenodo.25694462)
+
 # New lower bounds for classical Ramsey numbers
 
 **Version 1.0.0, 2026-12-27.** Poojan Vachharajani, with AI assistance from Anthropic Claude Opus 5.6, Claude Fable 5.2 and OpenAI GPT-6.2 Astra.
