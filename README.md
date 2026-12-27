@@ -10,7 +10,7 @@ R(s,t) is the least N such that every red/blue colouring of the edges of K_N con
 
 ## Status
 
-- **Review in progress for every cell.** The team's independent reviewer had not signed any cell when this version was built (`Reviewer signature: NONE` in the status file of every cell of the team's draft release, 2026-12-27). The last column of the table below records this. It will change to "reviewer PASS" cell by cell.
+- **Independent review: mathematics PASS for all 50 cells (2026-12-27).** The team's independent reviewer (a different AI system from the one that built the graphs) re-checked every graph with her own programs, the four R(4,t) headline cells also on the final bytes of this release, and the Lean theorems certify the actual graph files. The reviewer keeps priority open: a search of public sources cannot prove that no one found a bound first.
 - **"Previous best"** is the largest public lower bound that the team located for the cell on 2026-12-27, in the sources listed in [`novelty/SOURCES.tsv`](novelty/SOURCES.tsv) (the Ramsey graph registry at ramseygraphs.org, J. A. Liu's catalogue, the Leaps in Bounds certificate tree, Radziszowski's dynamic survey DS1 revision 18, arXiv, zbMATH, Zenodo, GitHub and others; a few sources could not be reached and are listed as NOT REACHED). The public table of these numbers changed almost daily in December 2026. "New" here means "above every bound found in those sources", nothing more. It is not a claim of priority. Please repeat the comparison before citing a cell.
 - Bounds only: no value of a Ramsey number is claimed.
 
@@ -20,56 +20,56 @@ R(s,t) is the least N such that every red/blue colouring of the edges of K_N con
 
 | Cell | New lower bound | Graph order N | Previous best public bound | Source of the previous bound (as recorded on 2026-12-27) | Gain | Review status |
 |---|---|---|---|---|---|---|
-| **R(4,11)** | **R(4,11) ≥ 106** | 105 | 103 | registry 4-11-102-1: jamesal1 (GitHub user); Liu catalogue K4_K11_n102 (catalogue ID, not an authorship assertion); Leaps in Bounds certificate tree | **+3** | review in progress |
-| **R(4,13)** | **R(4,13) ≥ 148** | 147 | 139 | registry 4-13-138-1: A. Nagda, P. Raghavan, A. Thakurta; Leaps in Bounds certificate tree | **+9** | review in progress |
-| **R(4,14)** | **R(4,14) ≥ 169** | 168 | 152 | Liu catalogue K4_K14_n151 (catalogue ID, not an authorship assertion) | **+17** | review in progress |
-| **R(4,15)** | **R(4,15) ≥ 190** | 189 | 165 | Liu catalogue K4_K15_n164 (catalogue ID, not an authorship assertion) | **+25** | review in progress |
-| R(4,16) | R(4,16) ≥ 214 | 213 | 178 | registry 4-16-177-1: E. Kuznetsov | +36 | review in progress |
-| R(4,17) | R(4,17) ≥ 235 | 234 | 201 | registry 4-17-200-1: Isaac Liu | +34 | review in progress |
-| R(4,18) | R(4,18) ≥ 256 | 255 | 215 | Liu catalogue K4_K18_n214 (catalogue ID, not an authorship assertion) | +41 | review in progress |
-| R(4,19) | R(4,19) ≥ 280 | 279 | 253 | registry 4-19-252-1: jamesal1 (GitHub user); Liu catalogue K4_K19_n252 (catalogue ID, not an authorship assertion) | +27 | review in progress |
-| R(4,20) | R(4,20) ≥ 301 | 300 | 259 | registry 4-20-258-1: jamesal1 (GitHub user); Liu catalogue K4_K20_n258 (catalogue ID, not an authorship assertion) | +42 | review in progress |
-| R(4,21) | R(4,21) ≥ 322 | 321 | 268 | Kanthan, Leslie, Basios, Mike, Lavender, Greg (2026-12-19) | +54 | review in progress |
-| R(4,22) | R(4,22) ≥ 343 | 342 | 314 | Li et al. (unpublished earlier construction); M. Lindsay and J. W. Cain (2015) | +29 | review in progress |
-| R(4,23) | R(4,23) ≥ 364 | 363 | 320 | registry 4-23-319-1: P. J. Chrisbacher; Liu catalogue K4_K23_n319 (catalogue ID, not an authorship assertion) | +44 | review in progress |
-| R(4,24) | R(4,24) ≥ 385 | 384 | 371 | Liu catalogue K4_K24_n370 (catalogue ID, not an authorship assertion) | +14 | review in progress |
-| R(5,17) | R(5,17) ≥ 391 | 390 | 388 | X. Xu, Z. Shao and S. P. Radziszowski (2011) [XSR2] | +3 | review in progress |
-| R(5,18) | R(5,18) ≥ 439 | 438 | 433 | registry 5-18-432-1: Will Mitchell | +6 | review in progress |
-| R(5,20) | R(5,20) ≥ 523 | 522 | 517 | registry 5-20-516-1: Will Mitchell | +6 | review in progress |
-| R(5,21) | R(5,21) ≥ 589 | 588 | 565 | Liu catalogue K5_K21_n564 (catalogue ID, not an authorship assertion) | +24 | review in progress |
-| R(6,14) | R(6,14) ≥ 360 | 359 | 357 | registry 6-14-356-1: E. Kuznetsov; Leaps in Bounds certificate tree | +3 | review in progress |
-| R(7,12) | R(7,12) ≥ 463 | 462 | 420 | registry 7-12-419-1: Byungkun Jang; Leaps in Bounds certificate tree | +43 | review in progress |
-| R(7,13) | R(7,13) ≥ 568 | 567 | 516 | registry 7-13-515-1: TurinTech AI (Artemis), with SimpleRose; Leaps in Bounds certificate tree | +52 | review in progress |
-| R(7,14) | R(7,14) ≥ 673 | 672 | 557 | Liu catalogue K7_K14_n556 (catalogue ID, not an authorship assertion) | +116 | review in progress |
-| R(7,15) | R(7,15) ≥ 799 | 798 | 631 | registry 7-15-630-1: Will Mitchell; Leaps in Bounds certificate tree | +168 | review in progress |
-| R(7,16) | R(7,16) ≥ 925 | 924 | 708 | registry 7-16-707-1: C. J. Beisel | +217 | review in progress |
-| R(7,17) | R(7,17) ≥ 1051 | 1050 | 746 | registry 7-17-745-1: Will Mitchell | +305 | review in progress |
-| R(7,18) | R(7,18) ≥ 1156 | 1155 | 827 | registry 7-18-826-1: Byungkun Jang | +329 | review in progress |
-| R(7,19) | R(7,19) ≥ 1261 | 1260 | 949 | registry 7-19-948-1: Will Mitchell | +312 | review in progress |
-| R(7,20) | R(7,20) ≥ 1366 | 1365 | 1033 | registry 7-20-1032-1: Will Mitchell; Liu catalogue K7_K20_n1032 (catalogue ID, not an authorship assertion) | +333 | review in progress |
-| R(7,21) | R(7,21) ≥ 1471 | 1470 | 1214 | W. Su, H. Luo, G. Li and Q. Li (2002) [SLLL] | +257 | review in progress |
-| R(7,22) | R(7,22) ≥ 1555 | 1554 | 1501 | Liu catalogue K7_K22_n1500 (catalogue ID, not an authorship assertion) | +54 | review in progress |
-| R(7,23) | R(7,23) ≥ 1639 | 1638 | 1513 | DS1 §2.3(h), strengthened term [XSR2] (2011); date of input may differ | +126 | review in progress |
-| R(8,16) | R(8,16) ≥ 967 | 966 | 923 | Liu catalogue K8_K16_n922 (catalogue ID, not an authorship assertion) | +44 | review in progress |
-| R(8,17) | R(8,17) ≥ 1093 | 1092 | 1005 | DS1 §2.3(i), Xu, Xie, Exoo and Radziszowski (2004); date of input may differ | +88 | review in progress |
-| R(8,18) | R(8,18) ≥ 1261 | 1260 | 1134 | registry 8-18-1133-1: Byungkun Jang | +127 | review in progress |
-| R(8,20) | R(8,20) ≥ 1534 | 1533 | 1459 | Byungkun Jang (2026) | +75 | review in progress |
-| R(8,21) | R(8,21) ≥ 1702 | 1701 | 1617 | DS1 §2.3(i), Xu, Xie, Exoo and Radziszowski (2004); date of input may differ | +85 | review in progress |
-| R(8,22) | R(8,22) ≥ 1870 | 1869 | 1669 | Petebacher / ramsey-lift2 (release 2026-12-17) | +201 | review in progress |
-| R(9,14) | R(9,14) ≥ 973 | 972 | 961 | Liu catalogue K9_K14_n960 (catalogue ID, not an authorship assertion) | +12 | review in progress |
-| R(9,15) | R(9,15) ≥ 1225 | 1224 | 1189 | registry 9-15-1188-1: Will Mitchell | +36 | review in progress |
-| R(9,16) | R(9,16) ≥ 1405 | 1404 | 1369 | Liu catalogue K9_K16_n1368 (catalogue ID, not an authorship assertion) | +36 | review in progress |
-| R(9,18) | R(9,18) ≥ 1801 | 1800 | 1729 | Liu catalogue K9_K18_n1728 (catalogue ID, not an authorship assertion) | +72 | review in progress |
-| R(9,19) | R(9,19) ≥ 2089 | 2088 | 1945 | Liu catalogue K9_K19_n1944 (catalogue ID, not an authorship assertion) | +144 | review in progress |
-| R(9,20) | R(9,20) ≥ 2269 | 2268 | 2197 | Liu catalogue K9_K20_n2196 (catalogue ID, not an authorship assertion) | +72 | review in progress |
-| R(9,21) | R(9,21) ≥ 2521 | 2520 | 2449 | Liu catalogue K9_K21_n2448 (catalogue ID, not an authorship assertion) | +72 | review in progress |
-| R(10,14) | R(10,14) ≥ 1219 | 1218 | 1029 | registry 10-14-1028-1: jamesal1 (GitHub user); Liu catalogue K10_K14_n1028 (catalogue ID, not an authorship assertion) | +190 | review in progress |
-| R(10,15) | R(10,15) ≥ 1450 | 1449 | 1313 | registry 10-15-1312-1: himin397 (GitHub user), by a theorem of Xu, Xie, Exoo and Radziszowski; Leaps in Bounds certificate tree | +137 | review in progress |
-| R(10,16) | R(10,16) ≥ 1723 | 1722 | 1422 | registry 10-16-1421-1: Will Mitchell | +301 | review in progress |
-| R(10,19) | R(10,19) ≥ 2542 | 2541 | 2336 | Liu catalogue K10_K19_n2335 (catalogue ID, not an authorship assertion) | +206 | review in progress |
-| R(10,20) | R(10,20) ≥ 2815 | 2814 | 2415 | Liu catalogue K10_K20_n2414 (catalogue ID, not an authorship assertion) | +400 | review in progress |
-| R(10,21) | R(10,21) ≥ 3088 | 3087 | 2711 | registry 10-21-2710-1: Will Mitchell | +377 | review in progress |
-| R(10,22) | R(10,22) ≥ 3361 | 3360 | 2917 | registry 10-22-2916-1: Will Mitchell | +444 | review in progress |
+| **R(4,11)** | **R(4,11) ≥ 106** | 105 | 103 | registry 4-11-102-1: jamesal1 (GitHub user); Liu catalogue K4_K11_n102 (catalogue ID, not an authorship assertion); Leaps in Bounds certificate tree | **+3** | mathematics PASS (independent reviewer, 2026-12-27) |
+| **R(4,13)** | **R(4,13) ≥ 148** | 147 | 139 | registry 4-13-138-1: A. Nagda, P. Raghavan, A. Thakurta; Leaps in Bounds certificate tree | **+9** | mathematics PASS (independent reviewer, 2026-12-27) |
+| **R(4,14)** | **R(4,14) ≥ 169** | 168 | 152 | Liu catalogue K4_K14_n151 (catalogue ID, not an authorship assertion) | **+17** | mathematics PASS (independent reviewer, 2026-12-27) |
+| **R(4,15)** | **R(4,15) ≥ 190** | 189 | 165 | Liu catalogue K4_K15_n164 (catalogue ID, not an authorship assertion) | **+25** | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(4,16) | R(4,16) ≥ 214 | 213 | 178 | registry 4-16-177-1: E. Kuznetsov | +36 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(4,17) | R(4,17) ≥ 235 | 234 | 201 | registry 4-17-200-1: Isaac Liu | +34 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(4,18) | R(4,18) ≥ 256 | 255 | 215 | Liu catalogue K4_K18_n214 (catalogue ID, not an authorship assertion) | +41 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(4,19) | R(4,19) ≥ 280 | 279 | 253 | registry 4-19-252-1: jamesal1 (GitHub user); Liu catalogue K4_K19_n252 (catalogue ID, not an authorship assertion) | +27 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(4,20) | R(4,20) ≥ 301 | 300 | 259 | registry 4-20-258-1: jamesal1 (GitHub user); Liu catalogue K4_K20_n258 (catalogue ID, not an authorship assertion) | +42 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(4,21) | R(4,21) ≥ 322 | 321 | 268 | Kanthan, Leslie, Basios, Mike, Lavender, Greg (2026-12-19) | +54 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(4,22) | R(4,22) ≥ 343 | 342 | 314 | Li et al. (unpublished earlier construction); M. Lindsay and J. W. Cain (2015) | +29 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(4,23) | R(4,23) ≥ 364 | 363 | 320 | registry 4-23-319-1: P. J. Chrisbacher; Liu catalogue K4_K23_n319 (catalogue ID, not an authorship assertion) | +44 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(4,24) | R(4,24) ≥ 385 | 384 | 371 | Liu catalogue K4_K24_n370 (catalogue ID, not an authorship assertion) | +14 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(5,17) | R(5,17) ≥ 391 | 390 | 388 | X. Xu, Z. Shao and S. P. Radziszowski (2011) [XSR2] | +3 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(5,18) | R(5,18) ≥ 439 | 438 | 433 | registry 5-18-432-1: Will Mitchell | +6 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(5,20) | R(5,20) ≥ 523 | 522 | 517 | registry 5-20-516-1: Will Mitchell | +6 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(5,21) | R(5,21) ≥ 589 | 588 | 565 | Liu catalogue K5_K21_n564 (catalogue ID, not an authorship assertion) | +24 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(6,14) | R(6,14) ≥ 360 | 359 | 357 | registry 6-14-356-1: E. Kuznetsov; Leaps in Bounds certificate tree | +3 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,12) | R(7,12) ≥ 463 | 462 | 420 | registry 7-12-419-1: Byungkun Jang; Leaps in Bounds certificate tree | +43 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,13) | R(7,13) ≥ 568 | 567 | 516 | registry 7-13-515-1: TurinTech AI (Artemis), with SimpleRose; Leaps in Bounds certificate tree | +52 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,14) | R(7,14) ≥ 673 | 672 | 557 | Liu catalogue K7_K14_n556 (catalogue ID, not an authorship assertion) | +116 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,15) | R(7,15) ≥ 799 | 798 | 631 | registry 7-15-630-1: Will Mitchell; Leaps in Bounds certificate tree | +168 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,16) | R(7,16) ≥ 925 | 924 | 708 | registry 7-16-707-1: C. J. Beisel | +217 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,17) | R(7,17) ≥ 1051 | 1050 | 746 | registry 7-17-745-1: Will Mitchell | +305 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,18) | R(7,18) ≥ 1156 | 1155 | 827 | registry 7-18-826-1: Byungkun Jang | +329 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,19) | R(7,19) ≥ 1261 | 1260 | 949 | registry 7-19-948-1: Will Mitchell | +312 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,20) | R(7,20) ≥ 1366 | 1365 | 1033 | registry 7-20-1032-1: Will Mitchell; Liu catalogue K7_K20_n1032 (catalogue ID, not an authorship assertion) | +333 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,21) | R(7,21) ≥ 1471 | 1470 | 1214 | W. Su, H. Luo, G. Li and Q. Li (2002) [SLLL] | +257 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,22) | R(7,22) ≥ 1555 | 1554 | 1501 | Liu catalogue K7_K22_n1500 (catalogue ID, not an authorship assertion) | +54 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(7,23) | R(7,23) ≥ 1639 | 1638 | 1513 | DS1 §2.3(h), strengthened term [XSR2] (2011); date of input may differ | +126 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(8,16) | R(8,16) ≥ 967 | 966 | 923 | Liu catalogue K8_K16_n922 (catalogue ID, not an authorship assertion) | +44 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(8,17) | R(8,17) ≥ 1093 | 1092 | 1005 | DS1 §2.3(i), Xu, Xie, Exoo and Radziszowski (2004); date of input may differ | +88 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(8,18) | R(8,18) ≥ 1261 | 1260 | 1134 | registry 8-18-1133-1: Byungkun Jang | +127 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(8,20) | R(8,20) ≥ 1534 | 1533 | 1459 | Byungkun Jang (2026) | +75 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(8,21) | R(8,21) ≥ 1702 | 1701 | 1617 | DS1 §2.3(i), Xu, Xie, Exoo and Radziszowski (2004); date of input may differ | +85 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(8,22) | R(8,22) ≥ 1870 | 1869 | 1669 | Petebacher / ramsey-lift2 (release 2026-12-17) | +201 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(9,14) | R(9,14) ≥ 973 | 972 | 961 | Liu catalogue K9_K14_n960 (catalogue ID, not an authorship assertion) | +12 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(9,15) | R(9,15) ≥ 1225 | 1224 | 1189 | registry 9-15-1188-1: Will Mitchell | +36 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(9,16) | R(9,16) ≥ 1405 | 1404 | 1369 | Liu catalogue K9_K16_n1368 (catalogue ID, not an authorship assertion) | +36 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(9,18) | R(9,18) ≥ 1801 | 1800 | 1729 | Liu catalogue K9_K18_n1728 (catalogue ID, not an authorship assertion) | +72 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(9,19) | R(9,19) ≥ 2089 | 2088 | 1945 | Liu catalogue K9_K19_n1944 (catalogue ID, not an authorship assertion) | +144 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(9,20) | R(9,20) ≥ 2269 | 2268 | 2197 | Liu catalogue K9_K20_n2196 (catalogue ID, not an authorship assertion) | +72 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(9,21) | R(9,21) ≥ 2521 | 2520 | 2449 | Liu catalogue K9_K21_n2448 (catalogue ID, not an authorship assertion) | +72 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(10,14) | R(10,14) ≥ 1219 | 1218 | 1029 | registry 10-14-1028-1: jamesal1 (GitHub user); Liu catalogue K10_K14_n1028 (catalogue ID, not an authorship assertion) | +190 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(10,15) | R(10,15) ≥ 1450 | 1449 | 1313 | registry 10-15-1312-1: himin397 (GitHub user), by a theorem of Xu, Xie, Exoo and Radziszowski; Leaps in Bounds certificate tree | +137 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(10,16) | R(10,16) ≥ 1723 | 1722 | 1422 | registry 10-16-1421-1: Will Mitchell | +301 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(10,19) | R(10,19) ≥ 2542 | 2541 | 2336 | Liu catalogue K10_K19_n2335 (catalogue ID, not an authorship assertion) | +206 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(10,20) | R(10,20) ≥ 2815 | 2814 | 2415 | Liu catalogue K10_K20_n2414 (catalogue ID, not an authorship assertion) | +400 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(10,21) | R(10,21) ≥ 3088 | 3087 | 2711 | registry 10-21-2710-1: Will Mitchell | +377 | mathematics PASS (independent reviewer, 2026-12-27) |
+| R(10,22) | R(10,22) ≥ 3361 | 3360 | 2917 | registry 10-22-2916-1: Will Mitchell | +444 | mathematics PASS (independent reviewer, 2026-12-27) |
 
 Rows: R(4,t) for t = 11, 13..24; R(5,t) for t = 17, 18, 20, 21; R(6,14); R(7,t) for t = 12..23; R(8,t) for t = 16, 17, 18, 20, 21, 22; R(9,t) for t = 14, 15, 16, 18, 19, 20, 21; R(10,t) for t = 14, 15, 16, 19, 20, 21, 22.
 
