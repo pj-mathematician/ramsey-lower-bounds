@@ -14,7 +14,7 @@ Write C = {1, 2, 4, 5, 8, 10, 11, 13, 16, 17, 19, 20} (the units of Z/21) and D 
 
 **Definition.** X_m has vertices (u, x) with u ∈ {0, …, m−1} and x ∈ Z/21, numbered 21u + x. Two vertices of the same block u are joined when y − x ∈ C. For u < v, (u, x) and (v, y) are joined when y − x ∈ D. There are no other edges. The order of the blocks matters: the rule is not symmetric in u and v.
 
-By the Chinese remainder theorem write x = (x mod 3, x mod 7). Then C is the set of differences that change both coordinates, so each block is K_3 × K_7 (the categorical product; clique number 3). D = {(0,3), (0,5), (0,6), (1,0), (2,0)}: exactly one coordinate changes, and if it is the mod-7 coordinate it changes by an element of N = {3, 5, 6}; note that −N = {1, 2, 4} is disjoint from N.
+By the Chinese remainder theorem write x = (x mod 3, x mod 7). Then C is the set of differences that change both coordinates, so each block is K_3 × K_7 (the categorical product; clique number 3). This block is not new: the 147-vertex circulant 4-14-147-1 of Nagda, Raghavan and Thakurta (arXiv:2603.09172) contains it on the seven cosets x ↦ 7x + c. The ordered chain of m blocks below, and the bound for every t, are ours. D = {(0,3), (0,5), (0,6), (1,0), (2,0)}: exactly one coordinate changes, and if it is the mod-7 coordinate it changes by an element of N = {3, 5, 6}; note that −N = {1, 2, 4} is disjoint from N.
 
 **Lemma 1 (no K_4).** ω(X_m) ≤ 3. [proof; also Lean, see below]
 
