@@ -1,0 +1,7 @@
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=2  time-limit=none  automorphisms=on  started 2026-12-31 14:51:19 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(4,15)	190	4689	exact structured replay	none	none	PASS: R(4,15) >= 191	adj.txt equal; 3.8 s	84e491de4cc6412a
+R(4,17)	235	6844	exact structured replay	none	none	PASS: R(4,17) >= 236	adj.txt equal; 0.1 s	b3382a5120617da3
+R(4,18)	256	8023	exact structured replay	none	none	PASS: R(4,18) >= 257	adj.txt equal; 0.1 s	b7a5b005e7fffe93
+R(8,16)	1016	209371	exact structured replay	none	none	PASS: R(8,16) >= 1017	adj.txt equal; 52.7 s	59ff8778e408604a
+# 4 graphs: 4 PASS, 0 FAIL, 0 OPEN (search not finished)

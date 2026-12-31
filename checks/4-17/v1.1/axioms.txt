@@ -1,0 +1,26 @@
+SqPack.T13.RoundSixtyTwoWitness.literal_forbidden: propext, Classical.choice, Quot.sound, calm_graph._native.native_decide.ax_1_1, file_edges._native.native_decide.ax_1_1, file_edges._native.native_decide.ax_1_2, fine_graph._native.native_decide.ax_1_1, fine_graph._native.native_decide.ax_1_2, gapFirst._native.native_decide.ax_1_1, gapSecond._native.native_decide.ax_1_1, tables._native.native_decide.ax_1_1, tables._native.native_decide.ax_1_10, tables._native.native_decide.ax_1_11, tables._native.native_decide.ax_1_12, tables._native.native_decide.ax_1_13, tables._native.native_decide.ax_1_14, tables._native.native_decide.ax_1_2, tables._native.native_decide.ax_1_3, tables._native.native_decide.ax_1_4, tables._native.native_decide.ax_1_5, tables._native.native_decide.ax_1_6, tables._native.native_decide.ax_1_7, tables._native.native_decide.ax_1_8, tables._native.native_decide.ax_1_9
+SqPack.T13.RoundSixtyTwoWitness.attained: propext, Classical.choice, Quot.sound, attained._native.native_decide.ax_1_1, attained._native.native_decide.ax_1_2, attained._native.native_decide.ax_1_3, attained._native.native_decide.ax_1_4
+SqPack.T13.RoundSixtyTwoWitness.ramsey_4_17_ge_236: propext, Classical.choice, Quot.sound, calm_graph._native.native_decide.ax_1_1, file_edges._native.native_decide.ax_1_1, file_edges._native.native_decide.ax_1_2, fine_graph._native.native_decide.ax_1_1, fine_graph._native.native_decide.ax_1_2, gapFirst._native.native_decide.ax_1_1, gapSecond._native.native_decide.ax_1_1, tables._native.native_decide.ax_1_1, tables._native.native_decide.ax_1_10, tables._native.native_decide.ax_1_11, tables._native.native_decide.ax_1_12, tables._native.native_decide.ax_1_13, tables._native.native_decide.ax_1_14, tables._native.native_decide.ax_1_2, tables._native.native_decide.ax_1_3, tables._native.native_decide.ax_1_4, tables._native.native_decide.ax_1_5, tables._native.native_decide.ax_1_6, tables._native.native_decide.ax_1_7, tables._native.native_decide.ax_1_8, tables._native.native_decide.ax_1_9
+
+'SqPack.T13.RoundSixtyTwoWitness.ramsey_4_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ calm_graph._native.native_decide.ax_1_1,
+ fine_graph._native.native_decide.ax_1_1,
+ fine_graph._native.native_decide.ax_1_2,
+ gapFirst._native.native_decide.ax_1_1,
+ gapSecond._native.native_decide.ax_1_1,
+ tables._native.native_decide.ax_1_1,
+ tables._native.native_decide.ax_1_10,
+ tables._native.native_decide.ax_1_11,
+ tables._native.native_decide.ax_1_12,
+ tables._native.native_decide.ax_1_13,
+ tables._native.native_decide.ax_1_14,
+ tables._native.native_decide.ax_1_2,
+ tables._native.native_decide.ax_1_3,
+ tables._native.native_decide.ax_1_4,
+ tables._native.native_decide.ax_1_5,
+ tables._native.native_decide.ax_1_6,
+ tables._native.native_decide.ax_1_7,
+ tables._native.native_decide.ax_1_8,
+ tables._native.native_decide.ax_1_9]

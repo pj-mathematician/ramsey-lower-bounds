@@ -1,0 +1,3 @@
+SqPack.T13.RoundFiftyTwo.ramsey_4_15_ge_191: propext, Classical.choice, Quot.sound
+SqPack.T13.RoundSixtyFourFile15.literal_forbidden: propext, Classical.choice, Quot.sound, literal_eq._native.native_decide.ax_1_1
+SqPack.T13.RoundSixtyFourFile15.attained: propext, Classical.choice, Quot.sound, attained._native.native_decide.ax_1_1, attained._native.native_decide.ax_1_2

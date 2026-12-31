@@ -1,0 +1,8 @@
+# 2026-12-31T03:39:36Z chk60 out/r60/CAND_4_18_256.g6 18 3 out/review/r60/rcheck.log
+b7a5b005e7fffe93e27b015330f9c24a7b2007ab81398f1b28a8945916b5f5d0  out/r60/CAND_4_18_256.g6
+b5ea2c596d4783749f47841fea566048a902a6d88547e52af064576628bb3990  work/bin/rcheck
+rcheck file=out/r60/CAND_4_18_256.g6 n=256 edges=8023 degrees=39..68 s=4 t=18 threads=3
+clique 4: NONE  nodes=5838
+independent set 18: NONE  nodes=3952293925
+RESULT PASS: no K_4, no independent 18-set on 256 vertices: R(4,18) >= 257
+# rc 0 2026-12-31T03:46:55Z

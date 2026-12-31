@@ -1,0 +1,6 @@
+b3382a5120617da30630f91d91c22aab925665c0027e7e3ceec836d7ebea9543  out/r62/g3x10_i141.g6
+b5ea2c596d4783749f47841fea566048a902a6d88547e52af064576628bb3990  work/bin/rcheck
+rcheck file=out/r62/g3x10_i141.g6 n=235 edges=6844 degrees=38..63 s=4 t=17 threads=2
+clique 4: NONE  nodes=4831
+independent set 17: NONE  nodes=1086817837
+RESULT PASS: no K_4, no independent 17-set on 235 vertices: R(4,17) >= 236

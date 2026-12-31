@@ -1,3 +1,7 @@
+# Additions in v1.1.0
+
+See [the 25-point extension, proof and DS1 comparison](ROW4.md), [the row-eight construction](ROW8.md) and [source notices](SOURCE-NOTICES.tsv). The original v1.0.1 note follows.
+
 # Ordered block lifts and new lower bounds for classical Ramsey numbers
 
 Technical note for version 1.0.1 of this repository (2026-12-27). Written from the project's working notes. Statements are marked as follows:

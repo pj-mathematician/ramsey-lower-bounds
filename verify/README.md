@@ -1,5 +1,7 @@
 # Checking the graphs
 
+For v1.1's four replacements run `python3 -B verify/verify.py --v11 --jobs 2` from the repository root. This is an exact alternate backend, **not** the original unrestricted Python search with a shorter timeout. It requires GCC C++17/libstdc++ and OpenMP. `literal.cpp` reads every adjacency, directly checks K4 and implements the layer recurrence over every quiet wing subset. For (8,16), `wcheck.cpp` exhausts the red search and `ind48.cpp` checks the full block/single/label geometry and exhausts the blue search. A one-sided result alone is not accepted. No backend reads a saved PASS. `row8_bytes.py` additionally compares the graph against the Lean tables; `pump.py` replays the finite premises of the uniform theorem. Without `--v11`, the dependency-free generic search remains available. With no filenames it uses `results.tsv`, not superseded graph files. A FAIL returns 1 and an OPEN returns 2. Historical timings below describe v1.0.1.
+
 ## `verify.py`
 
 ```

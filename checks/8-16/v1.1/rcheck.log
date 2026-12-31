@@ -1,0 +1,5 @@
+rcheck file=graph.g6 n=1016 edges=209371 degrees=326..547 s=8 t=16 threads=192
+clique 8: NONE  nodes=100347133
+independent set 16: NONE  nodes=2152720754220
+RESULT PASS: no K_8, no independent 16-set on 1016 vertices: R(8,16) >= 1017
+rc=0

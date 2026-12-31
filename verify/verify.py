@@ -21,7 +21,8 @@ vertex of S in O to the representative r of O; the image is a k-clique that
 contains r and avoids every earlier orbit. So it suffices to search, for each
 orbit, cliques through its representative inside the later orbits.
 
-Only the Python standard library is needed.
+The generic search needs only the Python standard library. The separate --v11
+mode compiles and runs bundled C++17 exact checkers for the four replacements.
 
 Usage:
   python3 verify/verify.py                    # every graph, no time limit
@@ -30,6 +31,7 @@ Usage:
   python3 verify/verify.py --no-aut ...       # plain search, no symmetry used
 """
 import argparse
+import csv
 import hashlib
 import multiprocessing as mp
 import os
@@ -37,6 +39,7 @@ import platform
 import re
 import sys
 import time
+import tempfile
 
 NAME = re.compile(r"R(\d+)_(\d+)_n(\d+)\.g6$")
 
@@ -329,6 +332,16 @@ def check_one(path, args, out):
     if os.path.exists(adj_txt):
         same = read_adjacency_text(adj_txt, n) == adj
         notes.append("adj.txt equal" if same else "ADJ.TXT DIFFERS")
+    if args.v11:
+        import structured
+        if n != N or notes != ['adj.txt equal']:
+            raise ValueError(f'{path}: wrong order or missing/different adjacency matrix')
+        structured.run(path, (s, t, n), args.jobs, args.build_directory)
+        verdict = f'PASS: R({s},{t}) >= {n+1}'
+        out.write('\t'.join([cell, str(n), str(edges), 'exact structured replay', 'none', 'none', verdict,
+                             f'adj.txt equal; {time.time()-t0:.1f} s', sha[:16]]) + '\n')
+        out.flush()
+        return verdict
     perms = []
     aut_txt = path[:-3] + ".aut.txt"
     if not args.no_aut and os.path.exists(aut_txt):
@@ -366,17 +379,27 @@ def check_one(path, args, out):
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("graphs", nargs="*", help="graph6 files (default: every graphs/R*_*_n*.g6)")
+    ap.add_argument("graphs", nargs="*", help="graph6 files (default: current witnesses in results.tsv)")
     ap.add_argument("--jobs", type=int, default=os.cpu_count() or 1, help="worker processes (default: all CPUs)")
     ap.add_argument("--time-limit", type=float, default=0, help="seconds per search (0 = none)")
     ap.add_argument("--max-n", type=int, default=0, help="skip graphs with more vertices")
     ap.add_argument("--no-aut", action="store_true", help="ignore .aut.txt files")
     ap.add_argument("--no-header", action="store_true")
+    ap.add_argument("--v11", action="store_true", help="recompute the four replacement witnesses with exact C++ backends")
     args = ap.parse_args()
+    if args.jobs < 1 or (args.v11 and (args.no_aut or args.time_limit or args.max_n)):
+        ap.error('use positive jobs; --v11 does not accept generic search or filter options')
     paths = args.graphs
+    if any(not NAME.fullmatch(os.path.basename(path)) or not os.path.isfile(path) for path in paths):
+        ap.error('expected existing R<s>_<t>_n<N>.g6 files')
     if not paths:
-        gdir = os.path.join(here, "..", "graphs")
-        paths = [os.path.join(gdir, f) for f in os.listdir(gdir) if NAME.search(f)]
+        with open(os.path.join(here, '..', 'results.tsv')) as table:
+            paths = [os.path.join(here, '..', row['graph_file']) for row in csv.DictReader(table, delimiter='\t')]
+        if args.v11:
+            import structured
+            paths = [path for path in paths if tuple(map(int, NAME.search(os.path.basename(path)).groups())) in structured.LAYOUTS]
+            if len(paths) != len(structured.LAYOUTS):
+                ap.error('incomplete v1.1 roster')
     def key(p):
         m = NAME.search(os.path.basename(p))
         return (int(m.group(3)), int(m.group(1)), int(m.group(2)))
@@ -391,11 +414,15 @@ def main():
             time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime())))
         out.write("\t".join(["cell", "n", "edges", "symmetry", "clique of size s", "independent set of size t",
                              "verdict", "notes", "sha256[:16]"]) + "\n")
-    verdicts = [check_one(p, args, out) for p in paths]
+    if not paths:
+        ap.error('no graphs selected')
+    with tempfile.TemporaryDirectory() as directory:
+        args.build_directory = directory
+        verdicts = [check_one(p, args, out) for p in paths]
     out.write("# %d graphs: %d PASS, %d FAIL, %d OPEN (search not finished)\n" % (
         len(verdicts), sum(v.startswith("PASS") for v in verdicts), sum(v == "FAIL" for v in verdicts),
         sum(v == "OPEN" for v in verdicts)))
-    return 1 if any(v == "FAIL" for v in verdicts) else 0
+    return 1 if any(v == "FAIL" for v in verdicts) else 2 if 'OPEN' in verdicts else 0
 
 
 if __name__ == "__main__":

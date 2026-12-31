@@ -1,0 +1,9 @@
+515620 numbered pairs agree; red 7-set and blue 15-set present
+410 local choices, 1068 reachable orbit states, 1 quiet wing sets, 8 suffix tables; N=147 omega=3 alpha=12
+410 local choices, 1068 reachable orbit states, 1019 quiet wing sets, 2464 suffix tables; N=235 omega=3 alpha=16
+410 local choices, 1068 reachable orbit states, 1019 quiet wing sets, 2579 suffix tables; N=256 omega=3 alpha=17
+410 local choices, 1068 reachable orbit states, 1019 quiet wing sets, 2672 suffix tables; N=277 omega=3 alpha=18
+410 local choices, 1068 reachable orbit states, 1019 quiet wing sets, 2736 suffix tables; N=298 omega=3 alpha=19
+410 local choices, 1068 reachable orbit states, 1019 quiet wing sets, 2800 suffix tables; N=319 omega=3 alpha=20
+410 local choices, 1068 reachable orbit states, 1019 quiet wing sets, 2864 suffix tables; N=340 omega=3 alpha=21
+410 local choices, 1068 reachable orbit states, 1019 quiet wing sets, 2928 suffix tables; N=361 omega=3 alpha=22

@@ -1,5 +1,7 @@
 # Rebuilding the Lean theorems
 
+**v1.1.0 additions.** The new root imports `RoundSixtyFourFile15`, `RoundSixtyTwoBound`, `RoundSixtyFile` and `Opus.Label.G816` under `SqPack.T13`. Their transitive local imports and all thirteen additional data inputs are bundled; only relative `include_str` paths have been relocated. The replacement axiom lists are under `../checks/<s>-<t>/v1.1/`. The row-four bounds at 17 and 18 and the uniform theorem use `native_decide`; the numerical bounds at (4,15) and (8,16) use standard axioms only. The following module counts, axiom totals and standalone full-build receipt describe **v1.0.1**, not a fresh standalone v1.1 build.
+
 This folder is a Lake project with the Lean 4 sources of the 50 cell theorems and of the general families described in `../NOTE.md`. The modules under `SqPack/T13/` are copied from the project's Lean library (`SqPack`), together with every module of that library they import (650 files). Nothing outside Mathlib and the Lean core is needed.
 
 ## Pinned versions

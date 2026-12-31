@@ -1,0 +1,5 @@
+84e491de4cc6412a93df6117dfb65b66f275ed8080c5a65665b4a8ecd37048f9  graph.g6
+rcheck file=out/r52/r8_six20_s1.g6 n=190 edges=4689 degrees=37..53 s=4 t=15 threads=1
+clique 4: NONE  nodes=3088
+independent set 15: NONE  nodes=54362086
+RESULT PASS: no K_4, no independent 15-set on 190 vertices: R(4,15) >= 191

@@ -1,0 +1,17 @@
+59ff8778e408604a144ece074927752cced6618d936b4e0bea3e01ed5ba28afb  graphs/R8_16_n1016.g6
+wcheck R8_16_n1016.g6 8 16 -j 10 -gb 60 -side clique
+graph R8_16_n1016.g6: 1016 vertices, 209371 joined pairs; question: R(8,16) >= 1017
+symmetries found and tested on all pairs: 0; classes of vertices: 1016, the largest has 1
+CLIQUES
+  method A: 1016 of 1016 classes searched to the end
+  no 8 pairwise joined vertices
+  states 41908818, next states 68329824, merged 26401910, widest 129912, 1.4 s
+RESULT one side only: clear (no PASS)
+exit code 4
+ind48 R8_16_n1016.g6 46 16
+1016 vertices: 46 blocks (all 466095 pairs among them as defined), 26 singles, 24 label vertices
+most unjoined blocks beside j unjoined singles, j = 0..10: 10 9 8 7 6 5 3 2 1 0 0  (65989 nodes)
+unjoined sets of label vertices 829, different label unions 601; full chain f(m): 0 7 8 9 10 10 11 12 13 14 15 16 17 18 19 20 21
+largest unjoined set 15 (j=0, |J|=0, blocks 10 with 15)
+RESULT: no t pairwise unjoined vertices
+exit code 0

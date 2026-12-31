@@ -1,0 +1,4 @@
+# verify.py  python 3.13.18  x86_64  cpus=192  jobs=2  time-limit=540 s  automorphisms=on  started 2026-12-31 14:26:35 UTC
+cell	n	edges	symmetry	clique of size s	independent set of size t	verdict	notes	sha256[:16]
+R(4,17)	235	6844	2 aut, 55 orbits	none [0.3 s]	NOT FINISHED (0 of 3161 tasks in 540 s) [540.0 s]	OPEN	adj.txt equal	b3382a5120617da3
+# 1 graphs: 0 PASS, 0 FAIL, 1 OPEN (search not finished)

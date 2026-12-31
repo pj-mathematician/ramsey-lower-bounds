@@ -1,0 +1,51 @@
+cell	graph_sha256	credits_public_source_reviewed	credits_structural_result_only	credits_matched_vertices	credits_pairs_checked
+4-11	a07eb3aee7dafea8ba3db3adbaac94491af96ed56f2fcb00554c3a2e88284e7b		No verified public-base map in this comparison; not an independence claim.		
+4-13	d8fc666af1057bae771a42b21ae94f61018310965e2b98d7101c85d0c74f9850		No verified public-base map in this comparison; not an independence claim.		
+4-14	124b0b90f24fa322b9fd2023aaa26e2b37efa3e8ca997fd045a2be98c5c68d87		No verified public-base map in this comparison; not an independence claim.		
+4-15	de7559e2e0d0f0ba57ee32a18165707f188797efcd45b7b12bc70c0eea7a1c20		No verified public-base map in this comparison; not an independence claim.		
+4-16	b89d38015e924b9e2c5c1edd7cf91162832fc1710ba44327b1b505442a96920f		No verified public-base map in this comparison; not an independence claim.		
+4-17	2fc0abcf110fd18d2009b868173bd7197f4bcbc044f3a47a1bb3d8aa00d1f30b		No verified public-base map in this comparison; not an independence claim.		
+4-18	46029f500d8535a302de9db9134ea868fa756ce10fbb57e97aa2b13628a67d39		No verified public-base map in this comparison; not an independence claim.		
+4-19	639457cac5aaf34787569f033a2645a06e07a13048789f5b2f80c351a1a7c3da		No verified public-base map in this comparison; not an independence claim.		
+4-20	5979c081655c1a364e21bbd798a00e5df146afc8ebe2573f2ade6fefda83b235		No verified public-base map in this comparison; not an independence claim.		
+4-21	159e9fc65bd6ccf43a8f51080a4fdd3824468bd9992037a47c9c7378f83b5a76		No verified public-base map in this comparison; not an independence claim.		
+4-22	38a8f98d30fdb5198bf7352afa80f5c9c623f51c69b41d440cbe4e21142edb34		No verified public-base map in this comparison; not an independence claim.		
+4-23	6f05de4922e1bed4d32a51fa1adac73c292d82cf3d35f2a2a91ddc7c6c6cb55f		No verified public-base map in this comparison; not an independence claim.		
+4-24	e0aabe48fb42eb1f9d9c048de638e8ea68202ddbc388c415f4f6edd6a90b16c0		No verified public-base map in this comparison; not an independence claim.		
+5-17	3f324cdfd9bc76cd81ec4f0484336e27e308f73ddaed527b093c38d9ed93d6c2	5-16-360-1, base of 60 points	Entire 60-vertex public comparator embeds as an induced subgraph of the 65-vertex release base.	60	1770
+5-18	27b62e2cfae8ae391044916cce760af24df9af73344cce9d1dad98ab68dbddfe		No verified public-base map in this comparison; not an independence claim.		
+5-20	e3dbf3c0ed8430d6250bd82546b4027ef64f8f9255334ea8b1d43b1cb3412d57	5-22-648-1, base of 108 points	A common 83-vertex induced subgraph; not an isomorphism of the full graphs.	83	3403
+5-21	f4d3395b10414bc36fcfbd00714db6cc683e0314c5d05ea3fe103b57ac20b04e	5-22-648-1, base of 108 points	A common 82-vertex induced subgraph; not an isomorphism of the full graphs.	82	3321
+6-14	e2174f9b13b67c242ebf37a8c26a3979b12d9be6fba6d8d132354d2aaa763cc6	6-14-356-1	Induced 108-point bridge between two circulants (356 and 359 vertices).	108	5778
+7-12	fc8eb267007a7fd01494195adac9991cff930ddc37797f358de78212f8b61757	McKay r37_22 no. 23	Isomorphism between the entire release base and the public comparator.	22	231
+7-13	1114c6222e18af758a348b9b55f6053a5f36492fcdadf563984ad10796eb9f84	McKay r38_27 no. 240166	Isomorphism between the entire release base and the public comparator.	27	351
+7-14	61f69fd7000dc730200def0aeae10dcacb07b0d8a75a8a1ed5313068a1504ff1	3-10-38-1	Entire 32-vertex release base embeds as an induced subgraph of the 38-vertex public comparator.	32	496
+7-15	a428a3d9293379189d61c8c535069b60cdcd16ff3627a07687e6fbb7f662f107	3-11-45-1	Entire 38-vertex release base embeds as an induced subgraph of the 45-vertex public comparator.	38	703
+7-16	82d171033924c2f9e80d0462995470f99cbf9b0a8cb6d99c9137c2ce50368969		No verified public-base map in this comparison; not an independence claim.		
+7-17	00d720720ca23def9ab006c17845220a4de988402dbb5837b8bb1c922403a09e		No verified public-base map in this comparison; not an independence claim.		
+7-18	dd76aa5e2b523f76264691f5919068984bd9b9ac49dc96cc9ffa28a2a182cda1		No verified public-base map in this comparison; not an independence claim.		
+7-19	20f1ee7d5e27704b7bf34cdb2be6f172f479d8cdda459402ff75798e0112b985		No verified public-base map in this comparison; not an independence claim.		
+7-20	66fc65dafa6532a099113c5ee3ecaaf76913a32b50dd5b99e53266b5119f92f8		No verified public-base map in this comparison; not an independence claim.		
+7-21	4b888930f88b419c3a10e9b4bad9384ec0d45f915552da77c11e6ee413b7c009		No verified public-base map in this comparison; not an independence claim.		
+7-22	0ad082a1f1008e20aebcb16d0e16aa21118fbd2f3cea8ed2899e170fd8f24098		No verified public-base map in this comparison; not an independence claim.		
+7-23	500334e52fd73f02a81b31e6a05b9c010e74a3bfbc30c603d13bb791a2527dc9		No verified public-base map in this comparison; not an independence claim.		
+8-16	fdb78d6fddad5fb7af58bf47d8b2bad3d812ac4c26c07732d1fb3db2d11e4595	3-11-46-1	Isomorphism between the entire release base and the public comparator.	46	1035
+8-17	4f4cce1a56ef77d9a7ad74bb32b19d01a5bbaf39959959d4fc8f0f80ecd1c502	3-12-52-1	Isomorphism between the entire release base and the public comparator.	52	1326
+8-18	4741ed4a8aa93655bb144403347868403dc48c374583af754009cfab606408aa	3-13-60-1	Isomorphism between the entire release base and the public comparator.	60	1770
+8-20	5d7733f9e59563d4c0927eb69795425b76f097d4c32b7479437758343e6ec099	3-15-73-1	Isomorphism between the entire release base and the public comparator.	73	2628
+8-21	1df71d9b0c35354012ec5849a14b6c106457ab349f90d9da00b5a6deec4fbf85	3-16-81-1	Isomorphism between the entire release base and the public comparator.	81	3240
+8-22	ffb1fc7b6b5fc1124ea357cee7b4fea9ab14fa3658f61c003892843f0a83a1ef	3-17-92-1	A common 84-vertex induced subgraph; not an isomorphism of the full graphs.	84	3486
+9-14	3c6f20eea4e4d07a3e5bc0093d682b0fe3ab8c48c6ea25abfb94cdc790024f49	McKay r38_27 no. 149249	Isomorphism between the entire release base and the public comparator.	27	351
+9-15	86fec7c44df80c926751f79ad5a2d4699830d3f2e4adec09f469a8fda10240e8	3-9-35-1	Entire 34-vertex release base embeds as an induced subgraph of the 35-vertex public comparator.	34	561
+9-16	6b07481d6637b7ad977f0793e30d839a0ced46704dd12121bbd7104a6d130e18		No verified public-base map in this comparison; not an independence claim.		
+9-18	65e5cf127d50363fe2d7516e2bfc7ae9f737cc6b55230ab1cf084fabc284e5ce	3-11-45-1	Entire 45-vertex public comparator embeds as an induced subgraph of the 50-vertex release base.	45	990
+9-19	8b6304258e6d50dca14520a13c400e45179390797213ff1fbaf69c8a86577630		No verified public-base map in this comparison; not an independence claim.		
+9-20	723b657e27660fce7ad15e97b843370a846f0272e9a8022ecba2bf3b8627cbb7		No verified public-base map in this comparison; not an independence claim.		
+9-21	d6f17a3b620787a4271043ec1817f2fb856b501d2a3bff8d2a447f25815ed458		No verified public-base map in this comparison; not an independence claim.		
+10-14	09a081f117cd8788ef03f1e609502f60619577b97cbbda00437c890eb2393f29		No verified public-base map in this comparison; not an independence claim.		
+10-15	fcc712a3bf5b01aab46fdd893d6f7afd1fdb71346c7f772e56a29536a00d2475		No verified public-base map in this comparison; not an independence claim.		
+10-16	8c8c7692e33ec77756db06d381a37d64a4c89fc27b8ee4a3cf2c87b3ac46ffb6		No verified public-base map in this comparison; not an independence claim.		
+10-19	7e409c555091c6f5a3a26eb23eae74ec462d0710c04d49f217b9f3ae508861b8		No verified public-base map in this comparison; not an independence claim.		
+10-20	e131a16a18b8155f1d725309a35e567a73f791624d56300d2bab9ef9ffe71d64		No verified public-base map in this comparison; not an independence claim.		
+10-21	fb8016576b39259f1a7cced05add7989534dfcdb2e301e8f426c649976f1520c		No verified public-base map in this comparison; not an independence claim.		
+10-22	283594d2f787658517b42387f510aa6accd3ffc6854aa4c2b0cd5a1fdf3a9e97		No verified public-base map in this comparison; not an independence claim.		

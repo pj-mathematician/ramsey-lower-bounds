@@ -1,0 +1,10 @@
+cell	whole_base(reviewer)	base_attribution(reviewer)	base_terms_note(reviewer)
+8-16	3-11-46-1	G. Exoo	G. Exoo: NO TERMS FOUND on cs.indstate.edu/ge/RAMSEY/, cs.indstate.edu/ge/ and in the two data files (0/1 matrices only) [RIGHTS.tsv line 10]
+8-17	3-12-52-1	M. Kolodyazhny	M. Kolodyazhny: NO TERMS FOUND: the lead reached his page on 2026-12-27 at 11:48:12 UTC (ref/r19_rights/lead/aluarium_wiki17_mozilla.html; RIGHTS.tsv line 11 still has the older HTTP 403); the registry pages state none either
+8-18	3-13-60-1	A. Nagda, P. Raghavan, A. Thakurta	Google Research: CC BY 4.0 for 'all datasets', Apache-2.0 for 'all source files' (top README of the repository); the folder's own README states nothing [RIGHTS.tsv line 7]
+8-19	3-14-66-1	M. Kolodyazhny	M. Kolodyazhny: NO TERMS FOUND: the lead reached his page on 2026-12-27 at 11:48:12 UTC (ref/r19_rights/lead/aluarium_wiki17_mozilla.html; RIGHTS.tsv line 11 still has the older HTTP 403); the registry pages state none either (the same page as for 3-12-52-1 and 3-15-73-1; it prints a matrix of a (3,14;66) graph, which is this graph: LINKS47.tsv, kind PAGE)
+8-20	3-15-73-1	M. Kolodyazhny	M. Kolodyazhny: NO TERMS FOUND: the lead reached his page on 2026-12-27 at 11:48:12 UTC (ref/r19_rights/lead/aluarium_wiki17_mozilla.html; RIGHTS.tsv line 11 still has the older HTTP 403); the registry pages state none either
+8-21	3-16-81-1	G. Exoo	G. Exoo: NO TERMS FOUND on cs.indstate.edu/ge/RAMSEY/, cs.indstate.edu/ge/ and in the two data files (0/1 matrices only) [RIGHTS.tsv line 10]
+8-22	3-17-92-1	Google Research (repository batch of 2026-10-22, no paper)	Google Research: CC BY 4.0 for 'all datasets', Apache-2.0 for 'all source files' (top README of the repository); the folder's own README states nothing [RIGHTS.tsv line 7]
+8-23	3-18-100-1	R. Galyavin	R. Galyavin: CC BY 4.0 (rights field of the DataCite record of the deposit, read 2026-12-28 01:00:43 UTC, r47/up/datacite_24285935.json; ref/galyavin/README.md says the same of the graph6 file and MIT of the code)
+8-24	3-19-108-1	jamesal1 (GitHub user)	J. A. Liu: Apache-2.0 [RIGHTS.tsv line 3]
