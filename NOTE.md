@@ -4,7 +4,7 @@ See [the 25-point extension, proof and DS1 comparison](ROW4.md), [the row-eight 
 
 # Ordered block lifts and new lower bounds for classical Ramsey numbers
 
-Technical note for version 1.0.1 of this repository (2026-12-27). Written from the project's working notes. Statements are marked as follows:
+Technical note for version 1.0.1 of this repository (2026-12-27). Statements are marked as follows:
 
 - **[Lean]**: a Lean 4 theorem in `lean/`, with the axioms it uses;
 - **[proof + finite check]**: a mathematical argument whose finite cases were decided by exact computer search, not formalised as one Lean theorem;
@@ -82,7 +82,7 @@ say which exceptional points it is joined to. The lift is the 21-label lift of S
 - *Red side.* A clique with no vertex in an exceptional block lies in the ordinary chain and is excluded by the certificate of Theorem 2. Otherwise, for a ≥ 17 a vacant period window can be deleted (moving later ranks down by 13 keeps every join), reducing a putative 10-clique to a = 16; for 10 ≤ a < 16 a period can be inserted at a cut that no short join crosses, raising a to 16. At a = 16 one fixes the first occupied exceptional point at label 0; the other nine vertices lie in one of three explicit induced graphs, in which two exact clique programs found no K_9. For a = 7, 8, 9 the same three-way reduction was checked directly, and a = 5, 6 are separate small cases.
 - *Blue side.* A dynamic programme over (exception mask, last four take/skip bits, 13 forbidden residues) with a domination check V_{k+1} ≤ 1 + V_k on every reachable state shows α(base) ≤ a at all lengths; then Lemma 3 gives α ≤ a + 5.
 
-The cells R(10,19) ≥ 2542, R(10,20) ≥ 2815, R(10,21) ≥ 3088, R(10,22) ≥ 3361 are the values of Theorem 4, 21 above Theorem 3. R(10,16) ≥ 1723 uses an 82-point base of the same kind (82 = 13·10 − 48). For these five cells there are single Lean theorems (`Opus.X1016` … `Opus.X1022`, through `PartialChain.bound`, with `native_decide`); the team's reviewer has seen a private build of them but no receipt from the team's shared build yet. They also build in this repository's `lean/` folder (axiom reports in `lean/BUILD_AXIOMS.txt`). The arithmetic lemmas of the reduction are in `ThreeExceptionCompression.lean`; the reduction itself is not formalised.
+The cells R(10,19) ≥ 2542, R(10,20) ≥ 2815, R(10,21) ≥ 3088, R(10,22) ≥ 3361 are the values of Theorem 4, 21 above Theorem 3. R(10,16) ≥ 1723 uses an 82-point base of the same kind (82 = 13·10 − 48). For these five cells there are single Lean theorems (`Opus.X1016` … `Opus.X1022`, through `PartialChain.bound`, with `native_decide`); the original per-cell evidence contains a private build log for each, not a second per-cell build log. They also build in this repository's `lean/` folder (axiom reports in `lean/BUILD_AXIOMS.txt`). The arithmetic lemmas of the reduction are in `ThreeExceptionCompression.lean`; the reduction itself is not formalised.
 
 ## 4. The six-fold ordered lift (J. A. Liu)
 
@@ -100,7 +100,7 @@ Cells: R(5,17), R(5,18), R(5,20), R(5,21), from bases on 65, 73, 87 and 98 point
 
 **Applying it twice.** The 6n vertices of the first lift are ordered by (base point, side, label) and lifted again, giving 36n vertices. Five finite checks on the base give a graph with no K_9 and no independent set of size a + 7 [Lean: `Opus.Double.bound`; the finite checks use `native_decide`]. Cells: R(9,14), R(9,15), R(9,16), R(9,18), R(9,19), R(9,20), R(9,21).
 
-The bases for rows 5 and 9 were found by the team's searches [search].
+The searches for rows 5 and 9 used published inputs and local changes [search]; see [the historical base comparisons](credits/historical-base-provenance.tsv).
 
 ## 5. R(6,14): a circulant on Z/359
 
@@ -113,11 +113,11 @@ The graph is the Cayley graph of Z/359 with a symmetric connection set (122-regu
 - The six-fold lift is J. A. Liu's. For the 21-label block, no outside source naming it was found in the files read for this note, but no dedicated search was run either.
 - Theorem 4 (273t − 2645) is not a Lean theorem for all t. The R(10,16) and R(10,19)..R(10,22) Lean theorems (they build in `lean/` of this repository).
 - Ten cell theorems (rows 9, R(10,14), R(10,15), R(7,23)) and Theorems 2 and 3 use `native_decide`, which trusts the Lean compiler as well as the kernel.
-- Not verified while writing this note: that Liu's proof text matches the Lean lemmas of Section 4 line by line; that the ordered pattern lists used in the R(9,t) clique check coincide with Liu's published list of ordered tests; an independent build receipt and axiom report for `Front10.ramsey_front` and `Chain10.ramsey_linear` (they were built by the team, but no receipt is in this repository). See also the status of each cell in `results.tsv`.
+- Not verified while writing this note: that Liu's proof text matches the Lean lemmas of Section 4 line by line; that the ordered pattern lists used in the R(9,t) clique check coincide with Liu's published list of ordered tests; a separate per-cell build of `Front10.ramsey_front` and `Chain10.ramsey_linear` (the repository build reports their axioms in `lean/BUILD_AXIOMS.txt`). See also the status of each cell in `results.tsv`.
 
 ## References
 
-Every URL below was either found in the team's saved copies of the source or fetched on 2026-12-27 (HTTP 200 with matching content). DOIs were confirmed through Crossref (journal papers) or the Zenodo API (Zenodo records). "(URL not confirmed)" marks a source for which no URL could be confirmed.
+Every URL below was either found in saved copies of the source or fetched on 2026-12-27 (HTTP 200 with matching content). DOIs were confirmed through Crossref (journal papers) or the Zenodo API (Zenodo records). "(URL not confirmed)" marks a source for which no URL could be confirmed.
 
 **Sources of the previous bounds in the results table, and prior work we build on**
 

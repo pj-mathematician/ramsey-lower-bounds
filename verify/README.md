@@ -1,6 +1,6 @@
 # Checking the graphs
 
-For v1.1's four replacements run `python3 -B verify/verify.py --v11 --jobs 2` from the repository root. This is an exact alternate backend, **not** the original unrestricted Python search with a shorter timeout. It requires GCC C++17/libstdc++ and OpenMP. `literal.cpp` reads every adjacency, directly checks K4 and implements the layer recurrence over every quiet wing subset. For (8,16), `wcheck.cpp` exhausts the red search and `ind48.cpp` checks the full block/single/label geometry and exhausts the blue search. A one-sided result alone is not accepted. No backend reads a saved PASS. `row8_bytes.py` additionally compares the graph against the Lean tables; `pump.py` replays the finite premises of the uniform theorem. Without `--v11`, the dependency-free generic search remains available. With no filenames it uses `results.tsv`, not superseded graph files. A FAIL returns 1 and an OPEN returns 2. Historical timings below describe v1.0.1.
+For v1.1's four replacements run `python3 -B verify/verify.py --v11 --jobs 2` from the repository root. This is an exact alternate backend, **not** the original unrestricted Python search with a shorter timeout. It requires GCC C++17/libstdc++ and OpenMP. `literal.cpp` reads every adjacency, directly checks K4 and implements the layer recurrence over every quiet wing subset. For (8,16), `wcheck.cpp` exhausts the red search and `ind48.cpp` checks the full block/single/label geometry and exhausts the blue search. A one-sided result alone is not accepted. No backend reads a saved PASS. `row8_bytes.py` additionally compares the graph against the Lean tables; `pump.py` replays the finite premises of the uniform theorem. Without `--v11`, the dependency-free generic search remains available. With no filenames it uses `results.tsv`, not superseded graph files. The generic checker returns 1 for FAIL and 2 for OPEN. A failing structured `--v11` replay can stop with a diagnostic traceback and status 1 instead of a formatted FAIL row. Neither a crash nor an unfinished search establishes a bound. Historical timings below describe v1.0.1.
 
 ## `verify.py`
 
@@ -32,19 +32,21 @@ The search is a branch and bound over Python integers used as bitsets, with the 
 
 | Graphs | Accepted automorphisms | Orbit size |
 |---|---|---|
-| R(4,11), R(4,13), R(4,14), R(4,15), rows 7, 8, 10 | label shift x ↦ x + 1 inside each 21-block | 21 |
-| R(4,16) .. R(4,24) | label shift x ↦ x + 7 on the blocks together with a 3-cycle on each triple of added points | 3 |
+| R(4,11), R(4,13), R(4,14), the v1.0.1 graph of R(4,15), rows 7, 8, 10 (the v1.0.1 graphs) | label shift x ↦ x + 1 inside each 21-block | 21 |
+| R(4,15), R(4,17), R(4,18) (the v1.1 graphs) | x ↦ x + 3 and x ↦ 4x on the labels of every layer, added points fixed | 7 within layers; 1 for each added point |
+| R(8,16) (the v1.1 graph) | none (no `.aut.txt` file) | - |
+| R(4,16), R(4,19) .. R(4,24), and the v1.0.1 graphs of R(4,17), R(4,18) | label shift x ↦ x + 7 on the blocks together with a 3-cycle on each triple of added points | 3 |
 | R(5,t) | label shift and side swap inside each 6-block | 6 |
 | R(9,t) | label shifts and side swaps inside the 36-blocks | 12 |
 | R(6,14) | x ↦ x + 1 mod 359 | 359 (one orbit) |
 
 ## `RESULTS.txt`
 
-The output of `verify.py` on all 50 graphs on the machine named in its header lines, with the time limits stated there. Rows marked `OPEN` are searches that did not end within the limit: they are not evidence either way, and for those cells the bound rests on the other checks listed in the top README. Nothing in that file was edited by hand; when a graph was run more than once, every run is kept, and the header of each block says which run it is.
+The output of `verify.py` on the 50 graphs of v1.0.1 on the machine named in its header lines, with the time limits stated there. Rows marked `OPEN` are searches that did not end within the limit: they are not evidence either way, and for those cells the bound rests on the cell-specific evidence described in [the check log guide](../checks/README.md). Nothing in that file was edited by hand; when a graph was run more than once, every run is kept, and the header of each block says which run it is.
 
 ## The other two programs
 
-- `rcheck.c`: the lead's exact checker (C, OpenMP), the program of check 1. `gcc -O2 -fopenmp -o rcheck verify/rcheck.c`, then `./rcheck graphs/R4_11_n105.g6 4 11 [-j THREADS] [-c]`. It uses no symmetry; `-c` also prints a clique of size s − 1 and an independent set of size t − 1.
+- `rcheck.c`: the exhaustive C/OpenMP program used for `check-1.log`. `gcc -O2 -fopenmp -o "${TMPDIR:-/tmp}/rcheck" verify/rcheck.c`, then `"${TMPDIR:-/tmp}/rcheck" graphs/R4_11_n105.g6 4 11 [-j THREADS] [-c]`. It uses no symmetry; `-c` also prints a clique of size s − 1 and an independent set of size t − 1.
 - `orchestrator_mc.py`: the program of check 3 (needs networkx): `python3 verify/orchestrator_mc.py graphs/R4_13_n147.g6 4 13`. It computes the clique number and the independence number exactly, with no symmetry and no parallelism, so it is practical for the smallest graphs only.
 
 ## Negative controls

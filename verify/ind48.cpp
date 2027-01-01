@@ -1,4 +1,4 @@
-// ind48.cpp GRAPH.g6 n t (= ind38.cpp of round 38 with the guards of round 48, see mk_ind48.py) : exact test "no t pairwise unjoined vertices" for a graph of 21n + r vertices, read from the FILE only.
+// ind48.cpp GRAPH.g6 n t : exact test "no t pairwise unjoined vertices" for a graph of 21n + r vertices, read from the FILE only.
 // 1. Shape, on every pair: blocks u = vertices 21u..21u+20; inside a block joined iff both coordinates of Z_3 x Z_7 change; two blocks are joined completely, or (u<v) exactly by label difference in {3,6,7,12,14}.
 //    Every further vertex is a SINGLE (whole blocks or nothing of a block) or a LABEL vertex (the same label set, not empty and not all, in every block); no single is joined to a label vertex.
 // 2. For every unjoined set J of label vertices: f_J(m) = largest unjoined set in m pairwise unjoined blocks without the labels of J (exact, all label states).

@@ -10,7 +10,7 @@ For `r ≥ 0` insert `r` new layers **after the first six old layers**, using th
 
 **Formal statement.** [`SqPack.T13.RoundSixtyTwoWitness.ramsey_4_linear`](lean/SqPack/T13/RoundSixtyTwoBound.lean) proves this for every natural `target ≥ 17` using `classicalRamseyNumber` (the least unavoidable order). The formal proof uses the verified layer walk and a finite gap test. Its evaluator dependencies are disclosed in [the axiom report](checks/4-17/v1.1/axioms.txt). The order-256 replacement is separately certified; it need not be this one-layer insertion.
 
-**Comparison.** The older pure chain gives `21t−125` for `t≥11`. The earlier 24-point and 27-point wings give `21t−122` for `t≥16` and `21t−119` for `t≥19` respectively. The present line gives the best bounds found on December 31 at **17 and 18**; at every `t≥19` the published 27-point line is two higher. None of these linear constructions asserts optimal asymptotic growth.
+**Comparison.** The older pure chain gives `21t−125` for `t≥11`. The earlier 24-point and 27-point wings give `21t−122` for `t≥16` and `21t−119` for `t≥19` respectively. The 22-point wing of the order-190 graph gives `21t−124` for `t≥15` ([`SqPack.T13.RoundFiftyTwo.family`](lean/SqPack/T13/RoundFiftyTwo/Main.lean)); substitute `extra=t−15` in that theorem to get `21(8+extra)+23=21t−124`. It is the best of these lines at `t=15` only. The present line gives the best bounds found on December 31 at **17 and 18**; at every `t≥19` this project's earlier 27-point line is two higher. None of these linear constructions asserts optimal asymptotic growth.
 
 | t | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|

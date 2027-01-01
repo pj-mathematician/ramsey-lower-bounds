@@ -16,7 +16,7 @@
 // SYMMETRIES.  For every b that divides n (b <= 64 for method B) the program tries the maps that change the labels 0..b-1 inside each run
 // of b consecutive vertices by x -> x+r or x -> m x (mod b).  A map is used only after it has been tested on ALL pairs of vertices.
 // Products of such maps keep all pairs too.
-// VERSION 3 (round 48), two additions:
+// Version 3 added two checks:
 //  * -fix K: the same maps are also tried on the vertices from K on, with the first K vertices left in place.  Tested on ALL pairs of the graph too.
 //  * Method B takes the run of equally long blocks at the end (its first block is `tail`) and tests the maps on ALL pairs of vertices IN THESE BLOCKS.
 //    They need not keep the joins to earlier vertices.  They are applied only to states of blocks >= tail: such a state is a set S of vertices in these
@@ -52,7 +52,7 @@
 //           -v          one line a class (A) or block (B)
 // Order and cut change the running time and the counts of states, never the answer.  Threads change neither the answer nor the counts of
 // method B, but with several threads another set of the same size may be printed.
-// Build: g++ -O3 -march=native -fopenmp -o wcheck wcheck.cpp      (team 13, Opus seat, round 49, 2026-12-28, version 4 = version 3 of round 48 with other endings; the searches are the same)
+// Build: g++ -O3 -march=native -fopenmp -o wcheck wcheck.cpp      (2026-12-28; version 4 changed exit handling, not the searches)
 #include <algorithm>
 #include <filesystem>
 #include <new>

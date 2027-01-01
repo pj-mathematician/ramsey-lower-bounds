@@ -1,4 +1,4 @@
-s	t	our_graph_order	our_bound	reviewer_located_floor	live_floor_today	registry_top_n	liu_top_n	leaps_lower	day_folder	flags_today	public_best_today	margin	floor_source_reviewer_wording	verdict
+s	t	our_graph_order	our_bound	previously_located_floor	live_floor_today	registry_top_n	liu_top_n	leaps_lower	day_folder	flags_today	public_best_today	margin	previous_comparison_source	verdict
 4	11	105	106	103	103	102	102	103	ref/day_1227_0323	none	103	3	registry 4-11-102-1: jamesal1 (GitHub user); Liu catalogue K4_K11_n102 (catalogue ID, not an authorship assertion); Leaps in Bounds certificate tree	NEW against the sources reached today
 4	13	147	148	139	139	138	0	139	ref/day_1227_0323	none	139	9	registry 4-13-138-1: A. Nagda, P. Raghavan, A. Thakurta; Leaps in Bounds certificate tree	NEW against the sources reached today
 4	14	168	169	152	152	150	151	151	ref/day_1227_0323	none	152	17	Liu catalogue K4_K14_n151 (catalogue ID, not an authorship assertion)	NEW against the sources reached today

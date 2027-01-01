@@ -1,6 +1,6 @@
 import SqPack.T13.RoundFiftyTwo.Main
 
-/-! The signed 190-vertex graph6 file, with both forbidden sets and attained extrema. -/
+/-! The released 190-vertex graph6 file, with both forbidden sets and attained extrema. -/
 
 namespace SqPack.T13.RoundSixtyFourFile15
 

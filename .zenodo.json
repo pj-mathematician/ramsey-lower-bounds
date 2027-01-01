@@ -1,9 +1,9 @@
 {
-  "title": "New lower bounds for classical Ramsey numbers",
-  "version": "1.1.0",
-  "publication_date": "2026-12-31",
+  "title": "Explicit lower bounds for classical Ramsey numbers",
+  "version": "1.1.1",
+  "publication_date": "2027-01-01",
   "upload_type": "dataset",
-  "description": "50 classical two-colour Ramsey lower bounds. Four replacement witnesses, with exact replay, dated public comparisons and Lean sources. R(4,t) ≥ 21t − 121 for every t ≥ 17. See the per-cell source and licence notices.",
+  "description": "50 classical two-colour Ramsey lower bounds. Four replacement witnesses, with exact replay, dated public comparisons and Lean sources. R(4,t) ≥ 21t − 121 for every t ≥ 17. See the per-cell source and licence notices. All calculations and proofs are from within the project; there has been no external review. The Apache-2.0 identifier applies only to the project’s own materials. It does not license third-party graphs or archived registry responses. Twelve historical project bounds are below later registry entries; see the dated table.",
   "creators": [
     {
       "name": "Vachharajani, Poojan"

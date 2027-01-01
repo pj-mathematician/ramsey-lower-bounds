@@ -1,4 +1,4 @@
-/* rcheck.c -- proof team 13's exact checker for a Ramsey witness.
+/* rcheck.c -- exhaustive checker for a Ramsey witness.
  *
  *   rcheck FILE s t [-j THREADS] [-c]
  *
@@ -14,8 +14,8 @@
  * vertex removed first, of least degree, gets the largest index); below that, bit-parallel branch and bound with a greedy
  * colouring bound (a vertex of colour c in the greedy colouring of the candidate set can head a clique of at most c
  * candidates of colour <= c).  Node counts are deterministic when the answer is NONE (they do not depend on threads).
- * Written from scratch for this team (2026-12-25); shares no code with the published checkers.
- * Build: gcc -O2 -fopenmp -o work/bin/rcheck work/chk/rcheck.c     (assertions stay on: no -DNDEBUG)
+ * Written from scratch for this project (2026-12-25); shares no code with the published checkers.
+ * Build: gcc -O2 -fopenmp -o "${TMPDIR:-/tmp}/rcheck" verify/rcheck.c     (assertions stay on: no -DNDEBUG)
  */
 #include <stdio.h>
 #include <stdlib.h>

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use these graphs or bounds, please cite them as below."
-title: "New lower bounds for classical Ramsey numbers"
-version: 1.1.0
-date-released: 2026-12-31
-license: Apache-2.0
+title: "Explicit lower bounds for classical Ramsey numbers"
+version: 1.1.1
+date-released: 2027-01-01
+license-url: "https://github.com/pj-mathematician/ramsey-lower-bounds#licence-and-citation"
 type: dataset
 authors:
   - family-names: Vachharajani
@@ -13,7 +13,7 @@ repository-code: "https://github.com/pj-mathematician/ramsey-lower-bounds"
 abstract: >-
   Explicit witnesses for 50 classical Ramsey lower bounds, including R(4,15) >= 191,
   R(4,17) >= 236, R(4,18) >= 257 and R(8,16) >= 1017. Source comparison dates
-  are recorded per cell. Includes R(4,t) >= 21t-121 for all t >= 17.
+  are recorded per cell. Twelve historical project bounds are superseded. Project-authored materials are Apache-2.0; third-party terms vary. Includes R(4,t) >= 21t-121 for all t >= 17.
 keywords:
   - Ramsey numbers
   - lower bounds

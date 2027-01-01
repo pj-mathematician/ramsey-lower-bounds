@@ -1,5 +1,5 @@
 name = "RamseyLowerBounds"
-version = "1.0.0"
+version = "1.1.1"
 keywords = ["math", "ramsey"]
 defaultTargets = ["SqPack"]
 
@@ -14,7 +14,7 @@ name = "mathlib"
 scope = "leanprover-community"
 rev = "v4.36.0"
 
-# The modules under SqPack/T13 are copied unchanged from the team's SqPack
+# The modules under SqPack/T13 are copied from the original SqPack
 # project, except that include_str paths now point into ./data.
 [[lean_lib]]
 name = "SqPack"
